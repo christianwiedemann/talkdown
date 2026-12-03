@@ -1,0 +1,9 @@
+.venv/
+out/
+__pycache__/
+.DS_Store
+# Mitschriften der Sendungen und Originaldateien werden nicht veröffentlicht
+data/*/transcript.*
+assets/3d/dl/
+assets/heads/raw/*
+!assets/heads/raw/meta.json

@@ -1,0 +1,48 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0;background:#223">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script>
+// Vorschau: ?rig=u1&clips=Punch_Jab,Punch_Cross&n=10&yaw=1.2  -> je Clip eine Zeile mit n Standbildern über die Clipdauer
+var q = new URLSearchParams(location.search), n = +(q.get('n') || 10), yaw = +(q.get('yaw') || 1.2), T = 150;
+var names = q.get('clips').split(','), leg = q.get('leg');
+var r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(n * T, names.length * T * 1.25); document.body.appendChild(r.domElement);
+r.setScissorTest(true); r.setClearColor(0x2d2a78);
+var scene = new THREE.Scene(); scene.add(new THREE.HemisphereLight(0xffffff, 0x444466, 1.1)); var dl = new THREE.DirectionalLight(0xffffff, .8); dl.position.set(1, 2, 3); scene.add(dl);
+var cam = new THREE.OrthographicCamera(-1.2, 1.2, 2.4, -0.6, 0.1, 50); cam.position.set(0, 0.9, 10); cam.lookAt(0, 0.9, 0);
+new THREE.GLTFLoader().load('/assets/' + q.get('rig') + '.glb', function (g) {
+  var m = g.scene; scene.add(m); m.rotation.y = yaw;
+  var mix = new THREE.AnimationMixer(m), bones = {}; m.traverse(function (o) { if (o.isBone) bones[o.name] = o; });
+  window.bones = Object.keys(bones);
+  var vars = q.get('var');
+  if (vars) { // Knochentest: je Zeile eine Achse, je Kachel ein Winkel von -amp bis +amp
+    var clip0 = THREE.AnimationClip.findByName(g.animations, names[0]), amp = +(q.get('amp') || 1.6), t0 = +(q.get('t') || 0);
+    var rows = vars.split(';'); r.setSize(n * T, rows.length * T * 1.25);
+    mix.clipAction(clip0).play();
+    rows.forEach(function (v, row) {
+      for (var i = 0; i < n; i++) {
+        mix.setTime(t0);
+        var saved = [];
+        v.split('+').forEach(function (one) { var p = one.split(':'), b = bones[p[0]], k = p[4] === undefined ? 1 : +p[4], fix = p[5];
+          if (!b) return; saved.push([b, b.quaternion.clone()]);
+          b.rotateOnAxis(new THREE.Vector3(+p[1], +p[2], +p[3]).normalize(), fix !== undefined ? +fix : (i / (n - 1) * 2 - 1) * amp * k); });
+        var y = (rows.length - 1 - row) * T * 1.25;
+        r.setViewport(i * T, y, T, T * 1.25); r.setScissor(i * T, y, T, T * 1.25); r.render(scene, cam);
+        saved.forEach(function (sv) { sv[0].quaternion.copy(sv[1]); });
+      }
+    });
+    document.title = Object.keys(bones).filter(function (b) { return /thigh|calf|shin|foot/i.test(b); }).join(',');
+    return;
+  }
+  names.forEach(function (nm, row) {
+    var clip = THREE.AnimationClip.findByName(g.animations, nm); if (!clip) return;
+    mix.stopAllAction(); var a = mix.clipAction(clip); a.play();
+    for (var i = 0; i < n; i++) {
+      mix.setTime(clip.duration * i / n);
+      if (leg) { var p = leg.split(':'), b = bones[p[0]]; if (b) b.rotateOnAxis(new THREE.Vector3(+p[1], +p[2], +p[3]).normalize(), +p[4]); }
+      var y = (names.length - 1 - row) * T * 1.25;
+      r.setViewport(i * T, y, T, T * 1.25); r.setScissor(i * T, y, T, T * 1.25); r.render(scene, cam);
+    }
+  });
+  document.title = 'done';
+});
+</script>

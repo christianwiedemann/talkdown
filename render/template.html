@@ -1,0 +1,220 @@
+<meta charset="utf-8">
+<title>Talkdown</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Press+Start+2P&family=VT323&display=swap">
+<style>
+/* Layout: ein Spielautomat. Anzeige oben, Bühne mit Kommentarzeile, ein Knopf, Kampfverlauf zum Aufklappen. Bewusst nur ein dunkles Erscheinungsbild. */
+:root {
+  color-scheme: dark;
+  --bg: #0c0a1f; --panel: #16132f; --ink: #f3f0e6; --muted: #a7a2c8; --line: #302b5c; --gold: #ffd23f; --hurt: #ff5a6a;
+  --pixel: "Press Start 2P", "Courier New", monospace;
+  --talk: "VT323", "Courier New", monospace;
+  --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body { background: var(--bg); color: var(--ink); font: 16px/1.5 var(--body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 1.5rem 3rem }
+main { max-width: 52rem; margin: 0 auto; display: flex; flex-direction: column; gap: 1.25rem }
+#app { display: flex; flex-direction: column; gap: 1rem }
+.brand { font: 400 1rem/1.2 var(--pixel); color: var(--gold); letter-spacing: .08em; text-transform: uppercase; margin: 0 0 .75rem }
+.picker { display: flex; flex-wrap: wrap; gap: .5rem }
+.picker button { font: 400 .5625rem/1.4 var(--pixel); text-transform: uppercase; padding: .625rem .75rem; background: var(--panel); border: 2px solid var(--line); color: var(--muted); text-align: left }
+.picker button[aria-current="true"] { border-color: var(--gold); color: var(--gold) }
+a { color: inherit; text-underline-offset: 3px }
+p { margin: 0 }
+button { font: inherit; color: inherit; cursor: pointer }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px }
+
+header h1 { font: 400 clamp(.9rem, 4vw, 1.6rem)/1.5 var(--pixel); margin: 0 0 .5rem; text-transform: uppercase; text-wrap: balance }
+header h1 small { font-size: .6em; color: var(--muted) }
+#meta, #cast { color: var(--muted); font-size: .875rem }
+#cast span { color: var(--muted) }
+
+/* Anzeige */
+.hud { display: grid; grid-template-columns: 1fr auto 1fr; gap: .375rem .75rem; align-items: center; font: 400 .5625rem/1.5 var(--pixel); text-transform: uppercase }
+#name-L, #name-R { min-width: 0; overflow-wrap: anywhere } #name-R { text-align: right }
+#round-no { grid-row: 1 / span 3; grid-column: 2; color: var(--gold); text-align: center; min-width: 5.5rem }
+.bar { grid-row: 2; position: relative; height: .875rem; background: var(--panel); border: 2px solid var(--ink) }
+.bar.L { grid-column: 1 } .bar.R { grid-column: 3 }
+.bar b, .bar i { position: absolute; top: 0; bottom: 0; width: 100% }
+.bar.L b, .bar.L i { right: 0 } .bar.R b, .bar.R i { left: 0 }
+.bar b { background: var(--ink); transition: width .35s .45s linear }
+.bar i { background: var(--gold); transition: width .08s linear }
+.bar i.low { background: var(--hurt) }
+
+/* Punktestand */
+.score { grid-row: 3; display: flex; flex-wrap: wrap; gap: .25rem 1rem; align-items: baseline; min-height: 1.5rem }
+#score-L { grid-column: 1 } #score-R { grid-column: 3; justify-content: flex-end }
+.sc { color: var(--c); display: inline-flex; gap: .375rem; align-items: baseline }
+.sc i { font-style: normal; opacity: .7 } .sc b { font: 400 1rem/1 var(--pixel); color: var(--ink) } .sc u { text-decoration: none; color: var(--gold) }
+.score.pop b { animation: pop .5s steps(5) }
+@keyframes pop { 0% { transform: scale(1.8); color: var(--gold) } 100% { transform: scale(1) } }
+@media (prefers-reduced-motion: reduce) { .score.pop b { animation: none } }
+
+/* Bühne */
+#stage { max-width: 100%; border: 2px solid var(--line); background: var(--panel); overflow: hidden; cursor: pointer }
+.screen { position: relative; aspect-ratio: 16 / 10; overflow: hidden }
+#world { position: absolute; inset: 0 }
+#world canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block }
+#gl { image-rendering: pixelated }
+
+.bubble { position: absolute; top: 3%; max-width: 46%; background: var(--ink); color: #14112b; border: 0; padding: .375rem .625rem .25rem; text-align: left;
+  font: 400 clamp(1.05rem, 3.4vw, 1.7rem)/1 var(--talk); box-shadow: 4px 4px 0 #00000066 }
+.bubble.L { left: 2%; border-left: 6px solid var(--c) } .bubble.R { right: 2%; border-right: 6px solid var(--c) }
+.bubble::after { content: ""; position: absolute; bottom: -8px; width: 10px; height: 8px; background: var(--ink) }
+.bubble.L::after { left: 22% } .bubble.R::after { right: 22% }
+#bubble-name { display: block; font: 400 .5rem/1.8 var(--pixel); text-transform: uppercase; color: #5b5680 }
+#bubble-name:empty { display: none }
+#bubble-tag { display: block; width: fit-content; margin: .25rem 0 .125rem; padding: .125rem .375rem; font: 400 .5rem/1.6 var(--pixel); text-transform: uppercase; color: #14112b }
+.dot { display: inline-block; width: .625rem; height: .625rem; margin-right: .375rem; vertical-align: baseline }
+
+.call { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; pointer-events: none; opacity: 0;
+  font: 400 clamp(1.75rem, 11vw, 5.5rem) var(--pixel); color: var(--gold); text-shadow: 4px 4px 0 #000, -2px -2px 0 #000; text-transform: uppercase }
+.call.go { animation: call .9s steps(10) forwards }
+@keyframes call { 0% { opacity: 1; transform: scale(3) } 18% { opacity: 1; transform: scale(.92) } 26% { opacity: 1; transform: scale(1) } 80% { opacity: 1; transform: scale(1) } 100% { opacity: 0; transform: scale(1.15) } }
+
+.banner { position: absolute; left: 0; right: 0; top: 14%; padding: .75rem 1rem; background: #0c0a1fd9; border-block: 2px solid var(--gold); text-align: center; pointer-events: none;
+  display: flex; flex-direction: column; gap: .5rem; text-transform: uppercase }
+.banner.tinted { border-color: var(--c) }
+.banner-kicker { font: 400 clamp(.5rem, 1.8vw, .75rem) var(--pixel); color: var(--gold) }
+.banner-title { font: 400 clamp(.7rem, 3vw, 1.4rem)/1.4 var(--pixel); text-wrap: balance }
+.banner.tinted .banner-title { color: var(--c) }
+.banner-sub { font: 400 clamp(1rem, 3vw, 1.5rem)/1 var(--talk); color: var(--ink); text-transform: none }
+
+#kom { display: flex; gap: .75rem; align-items: baseline; padding: .5rem .75rem; min-height: 2.75rem; background: #05040f; border-top: 2px solid var(--line) }
+#kom span { font: 400 .5rem var(--pixel); text-transform: uppercase; color: var(--gold); flex: none }
+#kom b { font: 400 clamp(1.1rem, 3.4vw, 1.5rem)/1.05 var(--talk); min-width: 0 }
+
+/* Knöpfe */
+.controls { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center }
+#next { font: 400 .625rem/1 var(--pixel); text-transform: uppercase; padding: .75rem .875rem; background: var(--gold); border: 2px solid var(--gold); color: #14112b; flex: 1 1 10rem }
+#fc, #ext { font: 400 .5625rem/1 var(--pixel); text-transform: uppercase; padding: .75rem .75rem; background: var(--panel); border: 2px solid var(--line) }
+#fc[aria-pressed="true"], #ext[aria-pressed="true"] { border-color: var(--gold); color: var(--gold) }
+.fact { font-size: .875rem; color: var(--muted) !important }
+#pips { display: flex; flex-wrap: wrap; gap: .25rem }
+.pip { font: 400 .5rem/1 var(--pixel); width: 1.75rem; height: 1.75rem; background: var(--panel); border: 2px solid var(--line); color: var(--muted); padding: 0 }
+.pip.won { background: var(--c); border-color: var(--c); color: #14112b }
+.pip.drawn { border-color: var(--muted); color: var(--ink) }
+.pip.cur { outline: 2px solid var(--gold); outline-offset: 1px }
+
+/* Kampfverlauf */
+#log { display: flex; flex-direction: column; gap: .375rem; min-height: 9rem }
+#log h2 { font: 400 .625rem/1.6 var(--pixel); text-transform: uppercase; color: var(--muted); margin: .5rem 0 .25rem }
+#log h2 a { font: 400 .8125rem var(--body); text-transform: none; margin-left: .5rem; white-space: nowrap }
+.hint { color: var(--muted) }
+.item { background: var(--panel); border-left: 4px solid var(--c, var(--gold)) }
+.item summary { cursor: pointer; padding: .5rem .75rem; display: flex; gap: .75rem; align-items: baseline }
+.who { font: 400 .5625rem var(--pixel); text-transform: uppercase; color: var(--c, var(--gold)); flex: none; min-width: 5.5rem }
+.line { min-width: 0 }
+.more { padding: 0 .75rem .75rem; color: var(--muted); font-size: .9375rem; max-width: 65ch; display: flex; flex-direction: column; gap: .375rem }
+.more p { color: var(--ink) }
+.form { font: 400 .5rem/1.8 var(--pixel); text-transform: uppercase; letter-spacing: .04em }
+.fouls { list-style: none; margin: 0; padding: 0; font-size: .875rem }
+.fouls span { font-weight: 600; margin-right: .375rem }
+.explain { max-width: 65ch }
+
+.card-wrap { overflow-x: auto }
+.tbl { border-collapse: collapse; width: 100%; font: 400 .5625rem var(--pixel); font-variant-numeric: tabular-nums }
+.tbl th, .tbl td { border: 2px solid var(--line); padding: .5rem; text-align: center; white-space: nowrap; color: var(--muted) }
+.tbl tbody th { text-align: left; text-transform: uppercase }
+.tbl td.win { background: #ffffff10 } .tbl td.sum { color: var(--ink) }
+
+.rules { color: var(--muted); font-size: .875rem; border-top: 2px solid var(--line); padding-top: .75rem }
+.rules summary { cursor: pointer; font: 400 .5625rem var(--pixel); text-transform: uppercase }
+.rules p { max-width: 65ch; margin-top: .5rem }
+#styles { margin: .5rem 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); gap: .5rem 1.25rem }
+#styles dt { font: 400 .5625rem/1.8 var(--pixel); text-transform: uppercase; color: var(--gold) }
+#styles dd { margin: 0 }
+.rules .sub { font: 400 .5625rem/1.8 var(--pixel); text-transform: uppercase; color: var(--gold); margin-top: 1rem }
+#matrix { margin-top: .5rem }
+.mx small { display: block; font: 400 .75rem/1.3 var(--body); text-transform: none; color: var(--muted); margin-top: .25rem; white-space: normal }
+.mx td { color: var(--ink); font-size: .75rem }
+.mx td.t3 { background: #ffd23f26 } .mx td.t2 { background: #ffd23f12 } .mx td.bad { background: #ff5a6a26; color: var(--hurt) }
+
+@media (max-width: 30rem) { .who { min-width: 0 } .item summary { flex-direction: column; gap: .25rem } }
+@media (prefers-reduced-motion: reduce) { .call.go { animation: none; opacity: 1 } .bar b { transition: none } }
+</style>
+
+<main>
+  <p class="brand">Talkdown</p>
+  <nav id="picker" class="picker" aria-label="Kampf wählen"></nav>
+  <div id="app"><p class="hint">Kampf wird geladen …</p></div>
+</main>
+
+<template id="tpl">
+  <header>
+    <h1 id="title"></h1>
+    <p id="meta"></p>
+    <p id="cast"></p>
+  </header>
+
+  <div class="hud" aria-hidden="true">
+    <div id="name-L"></div>
+    <div id="round-no"></div>
+    <div id="name-R"></div>
+    <div class="bar L"><b id="gh-L"></b><i id="hp-L"></i></div>
+    <div class="bar R"><b id="gh-R"></b><i id="hp-R"></i></div>
+    <div id="score-L" class="score"></div>
+    <div id="score-R" class="score"></div>
+  </div>
+
+  <div id="stage">
+    <div class="screen">
+      <div id="world" role="img" aria-label="Zwei Figuren mit Fotoköpfen kämpfen in einem Fernsehstudio">
+        <canvas id="bg" width="640" height="400"></canvas>
+        <canvas id="gl" width="640" height="400"></canvas>
+        <canvas id="cv" width="640" height="400"></canvas>
+      </div>
+      <button type="button" id="bubble" class="bubble" hidden><span id="bubble-name"></span><span id="bubble-text"></span><span id="bubble-tag" hidden></span></button>
+      <div id="call" class="call" aria-hidden="true"></div>
+      <div id="banner" class="banner" hidden></div>
+    </div>
+    <div id="kom"><span>Kommentar</span><b id="kom-text"></b></div>
+  </div>
+
+  <div class="controls">
+    <button type="button" id="next">Kampf starten</button>
+    <button type="button" id="fc" aria-pressed="true" hidden>Faktencheck an</button>
+    <button type="button" id="ext" aria-pressed="false" hidden>Kurzfassung</button>
+    <div id="pips" role="group" aria-label="Runde wählen"></div>
+  </div>
+
+  <section id="log" aria-live="polite"></section>
+
+  <details class="rules" open>
+    <summary>Schlagarten</summary>
+    <p>Die Art des Arguments bestimmt den Schlag. Wer sich in einem Streitpunkt einig ist, steht auf derselben Seite.</p>
+    <dl id="styles"></dl>
+    <p class="sub">Wie hart ein Schlag trifft</p>
+    <p>Die Stärke des Arguments gibt den Grundschaden vor, die Wahrheit verändert ihn. Ab 30 Schaden geht der Gegner zu Boden, ab 20 taumelt er zurück.</p>
+    <div id="matrix"></div>
+  </details>
+
+  <details class="rules">
+    <summary>Wertungsregeln</summary>
+    <p>Gewertet wird die Form des Arguments: Beleg, Schlüssigkeit, Antwort auf den Einwand. Die politische Position bleibt außer Wertung, ebenso die Frage, ob die genannten Zahlen stimmen.</p>
+    <p>Zehn Punkte für die bessere Seite, neun für die schwächere, acht nach Niederschlag. Die Sätze sind zugespitzte Kurzfassungen und keine wörtlichen Zitate.</p>
+    <p>Grundlage sind automatische Untertitel ohne Sprecherkennung. Wer was gesagt hat, ist aus dem Gesprächsverlauf erschlossen. Unsichere Stellen sind im Kampfverlauf markiert.</p>
+  </details>
+
+  <details class="rules">
+    <summary>Bildnachweis</summary>
+    <p>Die Köpfe sind bearbeitete Ausschnitte aus Fotos von Wikimedia Commons. Die Montage ist Satire und stammt nicht von den Abgebildeten oder den Fotografen.</p>
+    <p id="credits"></p>
+    <p>Figuren und Bewegungen: Quaternius, Universal Animation Library 1 und 2 (CC0).</p>
+  </details>
+</template>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/utils/SkeletonUtils.js"></script>
+<script>
+__STAGE__
+</script>
+<script>
+__APP__
+</script>
+<script>
+__LOADER__
+</script>

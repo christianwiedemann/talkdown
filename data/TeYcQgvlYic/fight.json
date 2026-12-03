@@ -1,0 +1,572 @@
+{
+ "slug": "lanz-precht-273",
+ "label": "Lanz + Precht, Folge 273",
+ "video": {
+  "id": "TeYcQgvlYic",
+  "title": "Frieden mit Putin - aber wie? | Lanz + Precht, Folge 273",
+  "channel": "ZDFheute Nachrichten",
+  "minutes": 58
+ },
+ "fighters": {
+  "a": {
+   "name": "Lanz",
+   "full": "Markus Lanz",
+   "look": {
+    "suit": "#2a2d3c",
+    "shirt": "#f1efe8",
+    "tie": "#ff4d5e",
+    "hair": "#3a2a1c",
+    "skin": "#e9b995",
+    "long": false
+   },
+   "head": "lanz"
+  },
+  "b": {
+   "name": "Precht",
+   "full": "Richard David Precht",
+   "look": {
+    "suit": "#2d3a4d",
+    "shirt": "#cfe2ff",
+    "tie": null,
+    "hair": "#6b5a48",
+    "skin": "#e3b08c",
+    "long": true
+   },
+   "head": "precht"
+  }
+ },
+ "rounds": [
+  {
+   "title": "NATO light",
+   "question": "Nimmt Putin eine Garantie nach Artikel 5 hin?",
+   "t": 192,
+   "blows": [
+    {
+     "by": "a",
+     "form": "Widerspruch",
+     "dmg": 20,
+     "short": "Putin schluckt NATO light? Niemals.",
+     "text": "Putin begründet den Krieg mit der NATO an seiner Grenze. Dann akzeptiert er keine Garantie, die wie NATO funktioniert.",
+     "move": "logik"
+    },
+    {
+     "by": "b",
+     "form": "Unterscheidung",
+     "dmg": 40,
+     "short": "Beistand ist keine Mitgliedschaft.",
+     "text": "Mitgliedschaft heißt Manöver, Truppen, Waffen im Land. Reine Beistandspflicht heißt nur: Angriff verboten. Die Bedrohung, die Putin nennt, entfällt.",
+     "move": "logik"
+    },
+    {
+     "by": "a",
+     "form": "Praxiseinwand",
+     "dmg": 20,
+     "short": "Garantie ohne Soldaten? Wertlos.",
+     "text": "Eine Garantie, die etwas wert ist, braucht am Ende westliche Soldaten im Land. Genau das lässt Putin nicht zu.",
+     "move": "logik"
+    },
+    {
+     "by": "b",
+     "form": "Zugeständnis",
+     "dmg": 0,
+     "short": "Praktisch ist das offen.",
+     "text": "Wie der Beistand praktisch funktioniert, ist offen. Diplomatie liefert nur das Mögliche, nicht das Wünschenswerte.",
+     "move": "rueckzug"
+    }
+   ],
+   "verdict": {
+    "winner": "draw",
+    "score": [
+     10,
+     10
+    ],
+    "text": "Precht trennt sauber zwischen Mitgliedschaft und Beistand. Lanz trifft mit der Umsetzungsfrage, die Precht einräumt. Beide Treffer zählen.",
+    "fouls": [],
+    "why": "Saubere Unterscheidung gegen berechtigte Praxisfrage. Beide treffen."
+   }
+  },
+  {
+   "title": "Abrüsten kostet",
+   "question": "Ist der Haken wirtschaftlich oder existenziell?",
+   "t": 382,
+   "blows": [
+    {
+     "by": "b",
+     "form": "Folgenargument",
+     "dmg": 15,
+     "short": "Abrüsten ruiniert Kiews Wirtschaft.",
+     "text": "Putin verlangt Abrüstung. Das trifft die Rüstungsindustrie, also das Herz der neuen ukrainischen Wirtschaft, und die 100 Milliarden aus Deutschland verzinsen sich nie.",
+     "move": "behauptung"
+    },
+    {
+     "by": "a",
+     "form": "Rahmenkritik",
+     "dmg": 35,
+     "short": "Raketen fürs Überleben, nicht fürs BIP.",
+     "text": "Die Ukraine baut Raketen nicht für die Konjunktur. Sie baut sie, um weiter zu existieren.",
+     "move": "logik"
+    },
+    {
+     "by": "b",
+     "form": "Nachbesserung",
+     "dmg": 0,
+     "short": "Stimmt. Zählt aber trotzdem.",
+     "text": "Einverstanden: Sie verliert vor allem die Fähigkeit zur Selbstverteidigung. Die ökonomische Seite bleibt trotzdem real.",
+     "move": "rueckzug"
+    }
+   ],
+   "verdict": {
+    "winner": "a",
+    "score": [
+     10,
+     9
+    ],
+    "text": "Precht eröffnet rein ökonomisch und übernimmt nach dem Einwand Lanz' Rahmen. Wer sein Argument nachbessern muss, gibt die Runde ab.",
+    "fouls": [],
+    "why": "Precht muss sein Argument nachbessern. Das kostet die Runde."
+   }
+  },
+  {
+   "title": "Kalter Krieg 2",
+   "question": "Hält die Gesellschaft die Aufrüstung aus?",
+   "t": 949,
+   "blows": [
+    {
+     "by": "b",
+     "form": "Prognose",
+     "dmg": 0,
+     "short": "Dauerrüstung zerstört uns.",
+     "text": "Szenario 2 bringt Stabilität, kostet aber Aufrüstung bis zum Billionenbetrag. Das führt mittelfristig zur dauerhaften Zerstörung unserer Gesellschaft.",
+     "move": "behauptung"
+    },
+    {
+     "by": "a",
+     "form": "Zustimmung",
+     "dmg": 0,
+     "short": "Sehe ich auch so.",
+     "text": "Das Geld fehlt überall, die Ränder profitieren. Vielleicht ist genau das Putins Falle.",
+     "move": "rueckzug"
+    }
+   ],
+   "verdict": {
+    "winner": "none",
+    "score": null,
+    "text": "Kein Gegner im Ring. Lanz stimmt zu und verstärkt. Runde ohne Wertung.",
+    "fouls": [
+     {
+      "by": "b",
+      "name": "Prognose ohne Beleg"
+     }
+    ],
+    "why": "Lanz stimmt zu. Ohne Gegner kein Kampf."
+   }
+  },
+  {
+   "title": "Zurück auf 1997",
+   "question": "Putins Forderung: Taktik oder Ziel?",
+   "t": 1160,
+   "blows": [
+    {
+     "by": "b",
+     "form": "Deutung",
+     "dmg": 12,
+     "short": "1997? Bloß eine Maximalforderung.",
+     "text": "Das ist eine Maximalforderung für den Verhandlungstisch. Niemand wird sie erfüllen, also muss man sie nicht ernst nehmen.",
+     "move": "behauptung"
+    },
+    {
+     "by": "a",
+     "form": "Zeitreihe",
+     "dmg": 35,
+     "short": "Er fordert es seit 2007.",
+     "text": "Er sagt dasselbe seit der Münchner Rede 2007: NATO zurück, Vetorecht bei Neuaufnahmen, Amerikaner raus. Wer es so lange wiederholt, meint es.",
+     "move": "beleg"
+    },
+    {
+     "by": "b",
+     "form": "Motivzuschreibung",
+     "dmg": 8,
+     "short": "Er will nur ein Schuldeingeständnis.",
+     "text": "Eigentlich will er ein Eingeständnis der Mitschuld des Westens. Das wäre der erste Schritt ins Gespräch.",
+     "move": "behauptung"
+    }
+   ],
+   "verdict": {
+    "winner": "a",
+    "score": [
+     10,
+     9
+    ],
+    "text": "Lanz belegt mit einer Zeitreihe. Precht antwortet mit einer Aussage darüber, was Putin eigentlich will. Beleg schlägt Deutung.",
+    "fouls": [],
+    "why": "Ein Beleg über Jahre schlägt eine Vermutung über Motive."
+   }
+  },
+  {
+   "title": "Die Münchner Rede",
+   "question": "War Selenskyjs Ultimatum ein Auslöser?",
+   "t": 1328,
+   "blows": [
+    {
+     "by": "b",
+     "form": "Kausalvermutung",
+     "dmg": 10,
+     "short": "Die Rede war der letzte Tropfen.",
+     "text": "Wer bei aufmarschierter russischer Armee ein Ultimatum zum Atomwaffenverzicht stellt, liefert womöglich den Tropfen, der das Fass überlaufen lässt.",
+     "move": "behauptung"
+    },
+    {
+     "by": "a",
+     "form": "Chronologie",
+     "dmg": 35,
+     "short": "Die Lazarette standen längst.",
+     "text": "Die Rede war fünf Tage vor dem Angriff. Feldlazarette, Blutkonserven und 200.000 Mann standen da schon. Die Entscheidung war gefallen.",
+     "move": "beleg"
+    },
+    {
+     "by": "a",
+     "form": "Kontext",
+     "dmg": 30,
+     "short": "Dreimal gefragt. Dreimal Schweigen.",
+     "text": "Die Ukraine hat seit 2014 dreimal Konsultationen verlangt, dreimal ohne Antwort. Russland hatte das Memorandum mit der Krim längst gebrochen.",
+     "move": "beleg"
+    },
+    {
+     "by": "b",
+     "form": "Rückzug",
+     "dmg": 0,
+     "short": "Das habe ich nie gesagt.",
+     "text": "Ich habe nie gesagt, die Rede sei der Grund. Sie war nur nicht förderlich. Das Motiv verstehe ich bis heute nicht.",
+     "move": "rueckzug"
+    },
+    {
+     "by": "a",
+     "form": "Erklärung",
+     "dmg": 20,
+     "short": "Das war Verzweiflung.",
+     "text": "Das Motiv heißt Verzweiflung. Er stand mit dem Rücken zur Wand.",
+     "move": "behauptung",
+     "wichtig": false
+    }
+   ],
+   "verdict": {
+    "winner": "a",
+    "score": [
+     10,
+     8
+    ],
+    "text": "Die Chronologie nimmt der Kausalvermutung die Grundlage. Precht räumt selbst ein, dass Russland den Vertrag zuerst brach, und verteidigt danach nur noch eine kleinere These.",
+    "fouls": [
+     {
+      "by": "b",
+      "name": "Rückzug auf die schwächere These"
+     },
+     {
+      "by": "b",
+      "name": "Unbelegt: »Stationierung amerikanischer Atomraketen war klar«"
+     }
+    ],
+    "why": "Die Chronologie widerlegt den Auslöser. Precht weicht zurück."
+   }
+  },
+  {
+   "title": "Alle Großmächte",
+   "question": "Ist Russlands Hegemonialdenken besonders?",
+   "t": 1980,
+   "blows": [
+    {
+     "by": "a",
+     "form": "Charakterisierung",
+     "dmg": 20,
+     "short": "Russland will wieder Einflusszonen.",
+     "text": "Russland kehrt zum Denken in Einflusssphären zurück. Nachbarn sollen spuren. Das ist revisionistisch.",
+     "move": "behauptung"
+    },
+    {
+     "by": "b",
+     "form": "Vergleich",
+     "dmg": 20,
+     "short": "Die USA haben 100 Stützpunkte.",
+     "text": "So verhalten sich Großmächte. Die USA haben weit über 100 Stützpunkte, mehr Kriege geführt, zwei Atombomben geworfen. Wir messen mit zweierlei Maß.",
+     "move": "vergleich"
+    },
+    {
+     "by": "a",
+     "form": "Gegenbehauptung",
+     "dmg": 0,
+     "short": "Das ist völlig anders.",
+     "text": "Ich sehe das fundamental anders. Putins Russland ist etwas völlig anderes als die USA.",
+     "move": "behauptung"
+    },
+    {
+     "by": "b",
+     "form": "Einordnung",
+     "dmg": 0,
+     "short": "Besser reden als schießen.",
+     "text": "Ideologie spielt bei keinem der drei mehr eine Rolle. Besser, sie reden miteinander, als dass sie Krieg führen.",
+     "move": "behauptung",
+     "wichtig": false
+    }
+   ],
+   "verdict": {
+    "winner": "draw",
+    "score": [
+     9,
+     9
+    ],
+    "text": "Prechts Vergleich beantwortet nicht, ob Russland heute gefährlich ist. Lanz sagt, es sei anders, aber nicht warum. Punktabzug für beide.",
+    "fouls": [
+     {
+      "by": "b",
+      "name": "Tu quoque"
+     },
+     {
+      "by": "a",
+      "name": "Behauptung ohne Begründung"
+     }
+    ],
+    "why": "Der Vergleich lenkt ab, die Antwort begründet nichts. Abzug für beide."
+   }
+  },
+  {
+   "title": "Putin, der Realist",
+   "question": "Großmachtpläne: Politik oder Wunschtraum?",
+   "t": 2271,
+   "blows": [
+    {
+     "by": "a",
+     "form": "Expertenzitat",
+     "dmg": 10,
+     "short": "Russland denkt in Zyklen, sagt Gady.",
+     "text": "Militäranalyst Gady: Russland denkt in Zyklen von Zusammenbruch und Wiederaufstieg, von 1905 über 1918 bis 1989. Die Krim war der erste Schritt zurück. Nichts deutet auf Abkehr.",
+     "move": "autoritaet"
+    },
+    {
+     "by": "b",
+     "form": "Unterscheidung",
+     "dmg": 20,
+     "short": "Träume sind keine Politik.",
+     "text": "Wunschträume sind keine Politik. Putin ist Realist und weiß, dass er keine zehn Prozent davon durchsetzt.",
+     "move": "logik"
+    },
+    {
+     "by": "a",
+     "form": "Gegenbeispiel",
+     "dmg": 35,
+     "short": "Kiew in drei Tagen? Realist?",
+     "text": "Ein Realist hätte nicht geglaubt, die Ukraine in drei Tagen einzunehmen.",
+     "move": "beleg"
+    }
+   ],
+   "verdict": {
+    "winner": "a",
+    "score": [
+     10,
+     9
+    ],
+    "text": "Das Gegenbeispiel stammt aus dem Fall selbst und bleibt unbeantwortet. Lanz' Zyklen-These stützt sich allerdings allein auf einen Gewährsmann.",
+    "fouls": [
+     {
+      "by": "a",
+      "name": "Autoritätsargument"
+     }
+    ],
+    "why": "Das Gegenbeispiel bleibt ohne Antwort."
+   }
+  },
+  {
+   "title": "15 Jahre Kriegswirtschaft",
+   "question": "Kann Russland nicht mehr umstellen?",
+   "t": 2587,
+   "blows": [
+    {
+     "by": "a",
+     "form": "Expertenzitat",
+     "dmg": 10,
+     "short": "15 Jahre Kriegswirtschaft, sagt Gady.",
+     "text": "Gady: Russland muss mindestens 15 Jahre Kriegswirtschaft weiterfahren. So schnell lässt sich das nicht zurückbauen.",
+     "move": "autoritaet"
+    },
+    {
+     "by": "b",
+     "form": "Kompetenzeinwand",
+     "dmg": 15,
+     "short": "Gady ist kein Ökonom.",
+     "text": "Gady ist Militäranalyst, kein Ökonom.",
+     "move": "logik",
+     "wichtig": false
+    },
+    {
+     "by": "a",
+     "form": "Anonyme Autorität",
+     "dmg": 0,
+     "short": "Das sagen Ökonomen.",
+     "text": "Das sagen Ökonomen.",
+     "move": "autoritaet",
+     "wichtig": false
+    },
+    {
+     "by": "b",
+     "form": "Symmetrie",
+     "dmg": 35,
+     "short": "Dann gilt das auch für Kiew.",
+     "text": "Dann gilt das auch für die Ukraine. Von der behauptet niemand, sie komme 15 Jahre nicht heraus.",
+     "move": "logik"
+    },
+    {
+     "by": "a",
+     "form": "Ausweichen",
+     "dmg": 0,
+     "short": "Kiew hat keine Wahl.",
+     "text": "Die Ukraine hat keine Wahl.",
+     "move": "rueckzug"
+    }
+   ],
+   "verdict": {
+    "winner": "b",
+    "score": [
+     9,
+     10
+    ],
+    "text": "Das Symmetrie-Argument sitzt. »Keine Wahl« erklärt nicht, warum dieselbe Regel für die Ukraine nicht gelten soll.",
+    "fouls": [
+     {
+      "by": "a",
+      "name": "Ökonomen ohne Namen"
+     }
+    ],
+    "why": "Gleiche Regel für beide Länder. Lanz weicht aus."
+   }
+  },
+  {
+   "title": "Wer ist hier naiv",
+   "question": "Auf welchen Frieden hinarbeiten?",
+   "t": 2715,
+   "blows": [
+    {
+     "by": "b",
+     "form": "Leerstelle",
+     "dmg": 10,
+     "short": "Keiner sagt je: Abrüstung.",
+     "text": "Das Wort Abrüstung fällt in der ganzen Debatte nicht. Szenario 1 hält diese Tür mittelfristig offen, Szenario 2 schließt sie.",
+     "move": "behauptung"
+    },
+    {
+     "by": "a",
+     "form": "Etikett",
+     "dmg": 0,
+     "short": "Sei nicht naiv!",
+     "text": "Man darf nicht naiv sein: 1,4 Millionen Mann, 100.000 Drohnen im Jahr, Raketen bis Deutschland. Was lässt dich glauben, dass Putin aufhört?",
+     "move": "strohmann"
+    },
+    {
+     "by": "b",
+     "form": "Richtigstellung",
+     "dmg": 15,
+     "short": "Naiv ist Dauerrüstung.",
+     "text": "Ich fordere keine Abrüstung ab morgen. Naiv ist, Daueraufrüstung für tragbar zu halten.",
+     "move": "logik"
+    },
+    {
+     "by": "b",
+     "form": "Testvorschlag",
+     "dmg": 15,
+     "short": "Anbieten. Dann wissen wir es.",
+     "text": "Szenario 1 anbieten, mit Obergrenzen für beide Armeen. Lehnt er ab, bleibt Szenario 2. Dann weiß man es.",
+     "move": "logik"
+    },
+    {
+     "by": "b",
+     "form": "Datenkritik",
+     "dmg": 10,
+     "short": "Kriegszahlen sagen nichts über danach.",
+     "text": "Truppenzahlen mitten im Krieg sagen nichts darüber, was nach einem Abkommen passiert.",
+     "move": "logik",
+     "wichtig": false
+    }
+   ],
+   "verdict": {
+    "winner": "b",
+    "score": [
+     9,
+     10
+    ],
+    "text": "»Naiv« trifft eine Position, die niemand vertreten hat. Precht liefert einen überprüfbaren Test. Lanz' Frage nach der kurzfristigen Antwort bleibt allerdings offen.",
+    "fouls": [
+     {
+      "by": "a",
+      "name": "Strohmann"
+     }
+    ],
+    "why": "»Naiv« trifft eine Position, die keiner vertritt."
+   }
+  },
+  {
+   "title": "1914 oder 1939",
+   "question": "Welcher Vorkriegsvergleich passt?",
+   "t": 3214,
+   "blows": [
+    {
+     "by": "a",
+     "form": "Dichotomie",
+     "dmg": 5,
+     "short": "1914 oder 1939?",
+     "text": "Zwei Lesarten: 1914, alle hochgerüstet und ein Funke genügt. Oder 1939, ein Aggressor zwischen schwachen Nachbarn.",
+     "move": "vergleich"
+    },
+    {
+     "by": "b",
+     "form": "Weder noch",
+     "dmg": 30,
+     "short": "Weder noch. Beides hinkt.",
+     "text": "Beides hinkt. 1914 rüsteten mehrere Mächte ahnungslos. 1939 gab es eine überlegene Militärmacht. Russland ist von der Ukraine aufgehalten worden.",
+     "move": "logik"
+    }
+   ],
+   "verdict": {
+    "winner": "b",
+    "score": [
+     9,
+     10
+    ],
+    "text": "Precht lehnt die Auswahl mit Begründung ab und nennt für jede Hälfte das fehlende Merkmal. Kein Konter mehr, Schlussgong.",
+    "fouls": [],
+    "why": "Precht verwirft beide Vergleiche mit Begründung."
+   }
+  }
+ ],
+ "moves": {
+  "logik": {
+   "name": "Gerade",
+   "desc": "Logik: Unterscheidung, Widerspruch, Einwand. Gerade, Cross oder Fronttritt, schnell und ohne Ausholen."
+  },
+  "beleg": {
+   "name": "Roundhouse-Kick",
+   "desc": "Tatsache: Zahl, Datum, Beispiel, Muster. Die Superkraft im Ring: volle Drehung mit gestrecktem Bein auf Kopfhöhe. Ist die Tatsache falsch, trifft der Tritt den, der sie benutzt."
+  },
+  "autoritaet": {
+   "name": "Wurf",
+   "desc": "Autorität: Zitat eines Experten. Ein Buch fliegt. Ohne Namen fällt es zu kurz."
+  },
+  "vergleich": {
+   "name": "Sprungtritt",
+   "desc": "Vergleich mit anderen Fällen. Sprung mit dem Knie voran, spektakulär, trifft selten das Thema."
+  },
+  "behauptung": {
+   "name": "Schwinger",
+   "desc": "Behauptung, Etikett, Prognose ohne Beleg. Weit ausgeholter Haken oder hoher Tritt, oft geblockt."
+  },
+  "rueckzug": {
+   "name": "Rückzug",
+   "desc": "Zugeständnis oder Ausweichen. Daumen hoch und ein Schritt zurück."
+  },
+  "strohmann": {
+   "name": "Strohmann",
+   "desc": "Angriff auf eine Position, die keiner vertritt. Trifft nur die Puppe."
+  }
+ },
+ "result": {
+  "short": "4:3 Runden. Der Niederschlag in Runde 5 entscheidet.",
+  "text": "Lanz gewinnt vier Runden, Precht drei, zwei enden unentschieden. Lanz trifft vor allem mit Roundhouse-Kicks: Daten, Zeitreihen, Gegenbeispiele. Precht punktet mit geraden Logikschlägen, verliert aber Punkte durch Schwinger ohne Beleg. Den Ausschlag gibt Runde 5, in der die Chronologie seine Vermutung zu Selenskyjs Rede widerlegt."
+ }
+}

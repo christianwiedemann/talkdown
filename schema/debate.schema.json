@@ -1,0 +1,196 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "debate.schema.json",
+  "title": "Debatte",
+  "description": "Themenneutrale Struktur einer Diskussion: Wer hat zu welchem Streitpunkt welche Position vertreten, mit welchen Argumenten, und wie hängen die Argumente zusammen. Enthält keine Darstellung (keine Farben, Schläge, Schadenswerte).",
+  "type": "object",
+  "required": ["source", "participants", "issues"],
+  "additionalProperties": false,
+  "properties": {
+    "source": {
+      "type": "object",
+      "required": ["url", "title"],
+      "additionalProperties": false,
+      "properties": {
+        "url": { "type": "string", "format": "uri" },
+        "title": { "type": "string" },
+        "channel": { "type": "string" },
+        "date": { "type": "string", "format": "date" },
+        "duration_s": { "type": "integer", "minimum": 0 },
+        "transcript": {
+          "type": "object",
+          "description": "Woher der Text stammt. Bestimmt, wie verlässlich die Sprecherzuordnung ist.",
+          "additionalProperties": false,
+          "properties": {
+            "kind": { "enum": ["auto_captions", "manual_captions", "asr_diarized", "manual"] },
+            "language": { "type": "string" }
+          }
+        }
+      }
+    },
+    "participants": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "role"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "#/$defs/id" },
+          "name": { "type": "string" },
+          "short": { "type": "string", "description": "Rufname für enge Anzeigen" },
+          "role": { "enum": ["host", "guest", "clip"], "description": "clip: Person kommt nur in einem Einspieler vor" },
+          "affiliation": { "type": "string" }
+        }
+      }
+    },
+    "issues": {
+      "type": "array",
+      "description": "Streitpunkte in der Reihenfolge des Gesprächs. Ein Streitpunkt ist eine Frage, auf die es mindestens zwei Antworten gibt.",
+      "items": { "$ref": "#/$defs/issue" }
+    },
+    "summary": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "headline": { "type": "string", "maxLength": 80 },
+        "text": { "type": "string" }
+      }
+    }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+    "span": {
+      "type": "object",
+      "description": "Stelle im Video in Sekunden",
+      "required": ["start"],
+      "additionalProperties": false,
+      "properties": { "start": { "type": "number", "minimum": 0 }, "end": { "type": "number", "minimum": 0 } }
+    },
+    "issue": {
+      "type": "object",
+      "required": ["id", "question", "positions", "arguments"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "title": { "type": "string", "maxLength": 30 },
+        "question": { "type": "string", "description": "Die strittige Frage, neutral formuliert" },
+        "span": { "$ref": "#/$defs/span" },
+        "positions": {
+          "type": "array",
+          "minItems": 1,
+          "description": "Die Antworten auf die Frage. Wer dieselbe Position hält, steht auf derselben Seite. Genau eine Position bedeutet: alle einig.",
+          "items": {
+            "type": "object",
+            "required": ["id", "label", "holders"],
+            "additionalProperties": false,
+            "properties": {
+              "id": { "$ref": "#/$defs/id" },
+              "label": { "type": "string", "description": "Die Position in einem Satz" },
+              "holders": { "type": "array", "items": { "$ref": "#/$defs/id" }, "description": "Teilnehmer, die diese Position vertreten" }
+            }
+          }
+        },
+        "arguments": { "type": "array", "items": { "$ref": "#/$defs/argument" } },
+        "assessment": { "$ref": "#/$defs/assessment" }
+      }
+    },
+    "argument": {
+      "type": "object",
+      "description": "Ein Redebeitrag, reduziert auf seinen Kern.",
+      "required": ["id", "speaker", "act", "scheme", "claim"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "speaker": { "$ref": "#/$defs/id" },
+        "attribution": { "enum": ["certain", "likely", "uncertain"], "default": "certain", "description": "Wie sicher die Zuordnung zum Sprecher ist" },
+        "span": { "$ref": "#/$defs/span" },
+        "position": { "$ref": "#/$defs/id", "description": "Position, der dieser Beitrag dient" },
+
+        "act": {
+          "enum": ["assert", "attack", "support", "concede", "evade", "agree", "question"],
+          "description": "Was der Beitrag im Gespräch tut. assert: neue These. attack: greift ein Argument an. support: stützt ein Argument der eigenen Seite. concede: räumt dem Gegner etwas ein. evade: weicht aus. agree: stellt Einigkeit fest. question: verlangt Beleg oder Antwort."
+        },
+        "target": {
+          "type": "object",
+          "description": "Worauf sich der Beitrag bezieht. Fehlt bei assert.",
+          "additionalProperties": false,
+          "properties": {
+            "argument": { "$ref": "#/$defs/id" },
+            "participant": { "$ref": "#/$defs/id" },
+            "mode": {
+              "enum": ["rebut", "undermine", "undercut"],
+              "description": "Nur bei attack. rebut: bestreitet die Schlussfolgerung. undermine: bestreitet eine Prämisse oder den Beleg. undercut: bestreitet, dass aus dem Beleg die Schlussfolgerung folgt."
+            }
+          }
+        },
+
+        "scheme": {
+          "enum": [
+            "evidence_statistic", "evidence_example", "evidence_document", "evidence_pattern",
+            "logic_distinction", "logic_contradiction", "logic_symmetry", "logic_consequence",
+            "authority_named", "authority_anonymous", "quote_clip",
+            "analogy", "comparison",
+            "assertion", "prediction", "motive_attribution", "value_appeal",
+            "none"
+          ],
+          "description": "Womit argumentiert wird. Das Vokabular ist geschlossen, damit Themes es vollständig abbilden können."
+        },
+        "flaws": {
+          "type": "array",
+          "description": "Formfehler, unabhängig davon, ob die These stimmt.",
+          "items": {
+            "enum": ["strawman", "ad_hominem", "tu_quoque", "whataboutism", "loaded_question", "slippery_slope", "false_dichotomy", "label_instead_of_argument", "redefinition", "motte_and_bailey", "unsupported", "topic_shift"]
+          }
+        },
+
+        "claim": { "type": "string", "description": "Kernaussage in ein bis zwei Sätzen, in indirekter Rede" },
+        "headline": { "type": "string", "maxLength": 40, "description": "Zugespitzte Kurzfassung für enge Anzeigen. Kein wörtliches Zitat." },
+        "grounds": { "type": "string", "description": "Der genannte Beleg, falls vorhanden (Toulmin: grounds)" },
+        "warrant": { "type": "string", "description": "Die unausgesprochene Schlussregel, falls sie strittig ist (Toulmin: warrant)" },
+
+        "factcheck": {
+          "type": "object",
+          "description": "Wahrheitsprüfung, getrennt von der Formwertung. Fehlt der Block, gilt die Aussage als ungeprüft. Ein Renderer darf den Block vollständig ignorieren.",
+          "required": ["checkable"],
+          "additionalProperties": false,
+          "properties": {
+            "checkable": { "type": "boolean", "description": "false bei Prognosen, Wertungen, Motiven. Dann gibt es keinen Wahrheitswert." },
+            "statement": { "type": "string", "description": "Die geprüfte Tatsachenbehauptung, so eng wie möglich gefasst" },
+            "truth": { "type": ["integer", "null"], "minimum": 0, "maximum": 100, "description": "Wie gut die Behauptung durch die Quellen gedeckt ist. 100: belegt. 0: widerlegt. null: prüfbar, aber noch nicht geprüft." },
+            "confidence": { "enum": ["low", "medium", "high"], "description": "Wie belastbar die Prüfung selbst ist" },
+            "note": { "type": "string", "description": "Was stimmt, was nicht, in einem Satz" },
+            "sources": {
+              "type": "array",
+              "items": {
+                "type": "object", "required": ["url"], "additionalProperties": false,
+                "properties": { "url": { "type": "string", "format": "uri" }, "title": { "type": "string" }, "date": { "type": "string", "format": "date" } }
+              }
+            }
+          }
+        },
+
+        "strength": {
+          "type": "integer", "minimum": 0, "maximum": 3,
+          "description": "Formale Stärke. 0: wirkungslos oder zurückgenommen. 1: bloße Behauptung. 2: begründet. 3: belegt und trifft den Punkt des Gegners."
+        },
+        "strength_reason": { "type": "string" },
+        "answered_by": { "type": "array", "items": { "$ref": "#/$defs/id" }, "description": "Argumente, die hierauf inhaltlich antworten. Leer heißt: blieb unbeantwortet." }
+      }
+    },
+    "assessment": {
+      "type": "object",
+      "description": "Urteil über den Streitpunkt nach Form, nicht nach Position.",
+      "required": ["outcome", "reason"],
+      "additionalProperties": false,
+      "properties": {
+        "outcome": { "enum": ["position_wins", "draw", "no_contest"] },
+        "winner": { "$ref": "#/$defs/id", "description": "Position, die den Punkt gewinnt. Nur bei position_wins." },
+        "margin": { "enum": ["narrow", "clear", "decisive"] },
+        "reason_short": { "type": "string", "maxLength": 80 },
+        "reason": { "type": "string" },
+        "decisive_arguments": { "type": "array", "items": { "$ref": "#/$defs/id" } }
+      }
+    }
+  }
+}

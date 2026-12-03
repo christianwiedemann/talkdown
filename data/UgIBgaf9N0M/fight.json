@@ -1,0 +1,620 @@
+{
+ "slug": "lanz-2026-12-01",
+ "label": "Markus Lanz, 1. Dezember 2026",
+ "video": {
+  "id": "UgIBgaf9N0M",
+  "title": "BSW öffnet sich der AfD: Das endgültige Ende der Brandmauer? | Markus Lanz vom 01. Dezember 2026",
+  "channel": "ZDFheute Nachrichten",
+  "minutes": 31
+ },
+ "fighters": {
+  "lanz": {
+   "name": "Lanz",
+   "full": "Markus Lanz, Moderator",
+   "color": "#ff5a6a",
+   "look": {
+    "suit": "#2a2d3c",
+    "shirt": "#f1efe8",
+    "tie": "#ff4d5e",
+    "hair": "#3a2a1c",
+    "skin": "#e9b995",
+    "long": false
+   },
+   "head": "lanz"
+  },
+  "frei": {
+   "name": "Frei",
+   "full": "Thorsten Frei, CDU",
+   "color": "#ffd23f",
+   "look": {
+    "suit": "#22242b",
+    "shirt": "#f1efe8",
+    "tie": "#ffd23f",
+    "hair": "#8a8478",
+    "skin": "#e6b592",
+    "long": false
+   },
+   "head": "frei"
+  },
+  "ma": {
+   "name": "Mohamed Ali",
+   "full": "Amira Mohamed Ali, BSW",
+   "color": "#c084fc",
+   "look": {
+    "suit": "#5b2a6e",
+    "shirt": "#f1e6f7",
+    "tie": null,
+    "hair": "#1c1512",
+    "skin": "#d9a27c",
+    "long": true
+   },
+   "head": "ma"
+  }
+ },
+ "moves": {
+  "logik": {
+   "name": "Gerade",
+   "desc": "Logik: Unterscheidung, Widerspruch, Einwand. Gerade, Cross oder Fronttritt, schnell und ohne Ausholen."
+  },
+  "beleg": {
+   "name": "Roundhouse-Kick",
+   "desc": "Tatsache: Zahl, Datum, Beispiel, Muster. Die Superkraft im Ring: volle Drehung mit gestrecktem Bein auf Kopfhöhe. Ist die Tatsache falsch, trifft der Tritt den, der sie benutzt."
+  },
+  "autoritaet": {
+   "name": "Wurf",
+   "desc": "Zitat oder Einspieler. Fliegt durch den Ring. Ohne Quelle fällt es zu kurz."
+  },
+  "vergleich": {
+   "name": "Sprungtritt",
+   "desc": "Vergleich mit anderen Fällen. Sprung mit dem Knie voran, spektakulär, trifft selten das Thema."
+  },
+  "behauptung": {
+   "name": "Schwinger",
+   "desc": "Behauptung, Etikett, Prognose ohne Beleg. Weit ausgeholter Haken oder hoher Tritt, oft geblockt."
+  },
+  "rueckzug": {
+   "name": "Rückzug",
+   "desc": "Zugeständnis oder Ausweichen. Daumen hoch und ein Schritt zurück."
+  },
+  "einig": {
+   "name": "Einigkeit",
+   "desc": "Alle stimmen zu. Für einen Moment gibt es Daumen hoch von allen."
+  }
+ },
+ "result": {
+  "short": "Drei Rundensiege mit Einspielern. Mohamed Ali steht immer allein.",
+  "text": "Mohamed Ali steht in allen sechs Runden allein: viermal gegen Lanz, einmal gegen Frei, am Ende gegen beide. Sie gewinnt zwei Runden, einmal mit konkreten Belegen (28 Prozent, Kita-Antrag), einmal indem sie eine Argumentkette zerlegt. Lanz gewinnt drei Runden, jedes Mal mit Einspielern und Protokollen, die frühere Aussagen aus dem BSW gegen die heutige Linie stellen. Frei gewinnt keine Runde und verliert Punkte durch Etiketten und Angriffe auf die Person."
+ },
+ "rounds": [
+  {
+   "title": "Gemeinsame Sache",
+   "question": "Macht das BSW gemeinsame Sache mit der AfD?",
+   "t": 0,
+   "left": [
+    "lanz"
+   ],
+   "right": [
+    "ma"
+   ],
+   "blows": [
+    {
+     "by": "lanz",
+     "move": "beleg",
+     "form": "Verweis auf Austritte",
+     "dmg": 20,
+     "short": "Ihre eigenen Leute sehen das so.",
+     "text": "Mitglieder des BSW werfen der eigenen Partei vor, der AfD zu helfen. Einige sind deshalb ausgetreten."
+    },
+    {
+     "by": "ma",
+     "move": "logik",
+     "form": "Grundsatz",
+     "dmg": 15,
+     "short": "Wir stimmen nach Inhalt ab. Punkt.",
+     "text": "Das BSW stelle sich auf keine Seite. Es stimme zu, wo es etwas richtig findet, und lehne ab, wo nicht. Neu sei nur, dass das in Sachsen-Anhalt Mehrheiten ergibt."
+    },
+    {
+     "by": "lanz",
+     "move": "autoritaet",
+     "form": "Einspieler",
+     "dmg": 25,
+     "short": "Leye: »Die AfD kann nur Gegner sein.«",
+     "text": "Einspieler vom Parteitag: BSW-Politiker Christian Leye nennt die AfD eine Partei, in der sich Rassisten bewegen wie Fische im Wasser. Sie könne nur Gegner sein."
+    },
+    {
+     "by": "ma",
+     "move": "rueckzug",
+     "form": "Zustimmung",
+     "dmg": 0,
+     "short": "Das teile ich. Sie ist unser Gegner.",
+     "text": "Sie teilt Leyes Satz und habe ihn in ihrer Rede selbst gesagt. Abgestimmt worden sei über einen weitergehenden Antrag."
+    },
+    {
+     "by": "lanz",
+     "move": "logik",
+     "form": "Widerspruch",
+     "dmg": 15,
+     "short": "Dann passt der gemeinsame Antrag nicht.",
+     "unsicher": true,
+     "text": "Lanz setzt an: Wer Leyes Satz teilt, müsse daraus Konsequenzen ziehen. Der Satz geht im Durcheinander teilweise unter.",
+     "wichtig": false
+    }
+   ],
+   "verdict": {
+    "winner": "L",
+    "score": [
+     10,
+     9
+    ],
+    "why": "Sie stimmt dem Einspieler zu und beantragt trotzdem gemeinsam.",
+    "text": "Lanz arbeitet mit Belegen aus der eigenen Partei. Mohamed Ali stimmt dem schärfsten davon zu, ohne zu erklären, wie das zu gemeinsamen Anträgen passt.",
+    "fouls": []
+   }
+  },
+  {
+   "title": "Wer macht die AfD stark",
+   "question": "Hilft das BSW der AfD oder die Politik der anderen?",
+   "t": 189,
+   "left": [
+    "frei"
+   ],
+   "right": [
+    "ma"
+   ],
+   "blows": [
+    {
+     "by": "ma",
+     "move": "vergleich",
+     "form": "Schuldumkehr",
+     "dmg": 10,
+     "short": "Stark gemacht haben die AfD andere.",
+     "text": "Zu Mehrheiten verholfen hätten der AfD die Parteien mit schlechter Politik, nicht das BSW. Ohne den Einzug des BSW hätte die AfD in Sachsen-Anhalt wohl die absolute Mehrheit."
+    },
+    {
+     "by": "frei",
+     "move": "behauptung",
+     "form": "Etikett",
+     "dmg": 0,
+     "short": "Passen Sie auf: Steigbügelhalter!",
+     "text": "Das BSW müsse aufpassen, nicht zum Steigbügelhalter der AfD zu werden."
+    },
+    {
+     "by": "frei",
+     "move": "rueckzug",
+     "form": "Zugeständnis",
+     "dmg": 0,
+     "short": "Sonst gebe ich Ihnen recht.",
+     "text": "Er räumt ein: Die Verhältnisse und die Politik entscheiden maßgeblich darüber, ob man Extreme zurückdrängt.",
+     "wichtig": false
+    },
+    {
+     "by": "ma",
+     "move": "beleg",
+     "form": "Zahl",
+     "dmg": 30,
+     "short": "AfD bei 28 Prozent. Wo hat es geklappt?",
+     "text": "Merz wollte die AfD halbieren, in der Regierungszeit habe sie sich verdoppelt. Im Bund stehe sie bei 28 Prozent."
+    },
+    {
+     "by": "frei",
+     "move": "behauptung",
+     "form": "Pauschalurteil",
+     "dmg": 0,
+     "short": "Ihre Rezepte führen ins Verderben.",
+     "text": "Ihre Vorschläge seien nicht durchgerechnet und machten die Wirtschaft kaputt. Ein Beispiel nennt er nicht.",
+     "wichtig": false
+    },
+    {
+     "by": "ma",
+     "move": "beleg",
+     "form": "Beispiel",
+     "dmg": 25,
+     "short": "Kita beitragsfrei. Mit AfD beschlossen.",
+     "text": "Gefragt, wo das BSW je Erfolg hatte: In Sachsen-Anhalt bleibe die Kita ab dem zweiten Kind beitragsfrei, durchgesetzt mit einem gemeinsamen Antrag mit der AfD."
+    },
+    {
+     "by": "frei",
+     "move": "logik",
+     "form": "Einwand",
+     "dmg": 15,
+     "short": "Auch Millionäre sparen jetzt.",
+     "text": "Die Entlastung gelte auch für Familien, die das Geld nicht brauchen. Das BSW habe vor allem Geld ausgegeben."
+    }
+   ],
+   "verdict": {
+    "winner": "R",
+    "score": [
+     9,
+     10
+    ],
+    "why": "Nach einem Erfolg gefragt, liefert sie einen. Frei bleibt beim Etikett.",
+    "text": "Frei verlangt ein Beispiel und bekommt eins. Seine eigenen Vorwürfe bleiben ohne Beleg, nur der Einwand zu den Millionären trifft. Mohamed Alis Schuldumkehr beantwortet allerdings nicht, ob das BSW der AfD hilft.",
+    "fouls": [
+     {
+      "by": "frei",
+      "name": "Etikett statt Argument (Steigbügelhalter)"
+     },
+     {
+      "by": "ma",
+      "name": "Schuldumkehr beantwortet die Frage nicht"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Das Versprechen von 2023",
+   "question": "Überzeugung oder Taktik?",
+   "t": 501,
+   "left": [
+    "lanz"
+   ],
+   "right": [
+    "ma"
+   ],
+   "blows": [
+    {
+     "by": "lanz",
+     "move": "autoritaet",
+     "form": "Zitat",
+     "dmg": 15,
+     "short": "Ernst: »Wollte keine Machthelfer.«",
+     "text": "Mitgründer Klaus Ernst ist ausgetreten. Er habe eine Alternative zur AfD gewollt und keine Partei, die ihr zur Macht verhilft.",
+     "wichtig": false
+    },
+    {
+     "by": "ma",
+     "move": "logik",
+     "form": "Abgrenzung",
+     "dmg": 15,
+     "short": "Keine Koalition. Keine Tolerierung.",
+     "text": "Das BSW gehe in keine Koalition mit der AfD und toleriere sie nicht. Abgelehnt werde nur, aus Prinzip nein zu sagen, auch wenn der Inhalt stimmt.",
+     "wichtig": false
+    },
+    {
+     "by": "lanz",
+     "move": "autoritaet",
+     "form": "Einspieler",
+     "dmg": 30,
+     "short": "2023: »Keine gemeinsame Sache mit AfD.«",
+     "text": "Einspieler: Sahra Wagenknecht sagt 2023, selbstverständlich werde man keine gemeinsame Sache mit der AfD machen. Mohamed Ali saß daneben."
+    },
+    {
+     "by": "ma",
+     "move": "behauptung",
+     "form": "Umdeutung",
+     "dmg": 0,
+     "short": "Ich sehe da keinen Widerspruch.",
+     "text": "Gemeinsame Sache hieße, sich inhaltlich anzunähern, und das tue das BSW nicht. Einen gemeinsamen Antrag könne man aber eine Art Zusammenarbeit nennen."
+    },
+    {
+     "by": "ma",
+     "move": "logik",
+     "form": "Wählerwille",
+     "dmg": 15,
+     "short": "44 Prozent ignoriert man nicht.",
+     "text": "44 Prozent in Sachsen-Anhalt haben AfD gewählt. Mit dieser Partei nicht einmal zu reden, ignoriere den Wählerwillen und sei undemokratisch.",
+     "wichtig": false
+    },
+    {
+     "by": "ma",
+     "move": "beleg",
+     "form": "Beispiel",
+     "dmg": 25,
+     "short": "Grüne zogen eigenen Antrag zurück.",
+     "text": "In Sachsen bekam ein Tierschutz-Antrag der Grünen mit AfD-Stimmen eine Mehrheit. Die Grünen zogen ihn zurück. Das sei Politiktheater."
+    },
+    {
+     "by": "lanz",
+     "move": "logik",
+     "form": "Rückfrage",
+     "dmg": 15,
+     "short": "Die Frage war: Haben Sie Überzeugungen?",
+     "text": "Es gehe ihm nicht um die AfD, sondern darum, ob das BSW zu dem steht, was es 2023 versprochen hat."
+    }
+   ],
+   "verdict": {
+    "winner": "L",
+    "score": [
+     10,
+     9
+    ],
+    "why": "Das Zitat von 2023 steht. »Kein Widerspruch« erklärt es nicht weg.",
+    "text": "Mohamed Ali hat mit dem zurückgezogenen Antrag ein starkes Beispiel gegen die Brandmauer. Es beantwortet aber nicht die Frage nach dem eigenen Versprechen. Dafür deutet sie »gemeinsame Sache« um und räumt zugleich ein, dass man von Zusammenarbeit sprechen kann.",
+    "fouls": [
+     {
+      "by": "ma",
+      "name": "Umdeutung von »gemeinsame Sache«"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Gas und Flucht",
+   "question": "Führt russisches Gas zu Millionen Flüchtlingen?",
+   "t": 877,
+   "left": [
+    "lanz"
+   ],
+   "right": [
+    "ma"
+   ],
+   "blows": [
+    {
+     "by": "lanz",
+     "move": "einig",
+     "form": "Einigkeit",
+     "dmg": 0,
+     "short": "Energiekosten: Alle sind bei Ihnen.",
+     "text": "Lanz hält fest: Dass die Energiekosten ein Problem sind, sieht die ganze Runde so wie sie.",
+     "wichtig": false
+    },
+    {
+     "by": "lanz",
+     "move": "behauptung",
+     "form": "Folgenkette",
+     "dmg": 10,
+     "short": "Gas kaufen füllt Putins Kriegskasse.",
+     "text": "Mit dem Geld aus Gasverkäufen könne Putin den Krieg endlos in die Länge ziehen."
+    },
+    {
+     "by": "lanz",
+     "move": "behauptung",
+     "form": "Suggestivfrage",
+     "dmg": 0,
+     "short": "Dann fliehen Millionen. Ist das okay?",
+     "text": "Gewinne Russland, machten sich Millionen Ukrainer auf den Weg nach Westen. Ob eine migrationskritische Partei das in Kauf nehme?"
+    },
+    {
+     "by": "ma",
+     "move": "logik",
+     "form": "Kettenkritik",
+     "dmg": 20,
+     "short": "Diese Kette hält nicht.",
+     "text": "Das Szenario verbinde Dinge, die nicht zusammengehören. Dass Gaskäufe aus Deutschland den Krieg entscheiden, sei nicht erkennbar. Russland werde sein Gas auch so los."
+    },
+    {
+     "by": "ma",
+     "move": "vergleich",
+     "form": "Vergleich",
+     "dmg": 10,
+     "short": "Die USA kaufen auch in Russland.",
+     "text": "Die USA und andere Länder kauften weiter russische Rohstoffe, Deutschland ebenfalls, nur über Drittländer.",
+     "wichtig": false
+    },
+    {
+     "by": "lanz",
+     "move": "beleg",
+     "form": "Zahl",
+     "dmg": 15,
+     "short": "40 Prozent Kriegswirtschaft.",
+     "text": "40 Prozent der russischen Wirtschaft seien auf Krieg umgestellt, die Armee wachse auf 1,3 Millionen Mann. Das lasse sich nicht einfach zurückdrehen.",
+     "wichtig": false
+    },
+    {
+     "by": "lanz",
+     "move": "logik",
+     "form": "Nachfrage",
+     "dmg": 10,
+     "short": "Sie liefern aber keine Waffen.",
+     "text": "Das BSW sage, die Ukraine solle nicht verlieren, wolle ihr aber militärisch nicht helfen. Mohamed Ali bestätigt das.",
+     "wichtig": false
+    },
+    {
+     "by": "ma",
+     "move": "beleg",
+     "form": "Lagebild",
+     "dmg": 20,
+     "short": "Trotz Waffen verliert die Ukraine.",
+     "text": "Seit Jahren heiße es, mehr Waffen brächten Russland in Bedrängnis. Eingetreten sei das Gegenteil, die Lage der Ukraine werde täglich schlechter."
+    }
+   ],
+   "verdict": {
+    "winner": "R",
+    "score": [
+     9,
+     10
+    ],
+    "why": "Die Frage ruht auf einer Kette, deren Glieder sie bestreitet.",
+    "text": "Lanz' Frage setzt voraus, dass Gaskäufe den Krieg entscheiden. Mohamed Ali greift genau diese Voraussetzung an. Ihre Antwort auf die Flüchtlingsfrage selbst bleibt knapp, und der Verweis auf die USA lenkt ab.",
+    "fouls": [
+     {
+      "by": "lanz",
+      "name": "Suggestivfrage mit strittiger Voraussetzung"
+     },
+     {
+      "by": "ma",
+      "name": "Vergleich mit den USA lenkt ab"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Der Mann aus Moskau",
+   "question": "Mit wem soll man verhandeln?",
+   "t": 1273,
+   "left": [
+    "lanz"
+   ],
+   "right": [
+    "ma"
+   ],
+   "blows": [
+    {
+     "by": "lanz",
+     "move": "autoritaet",
+     "form": "Einspieler",
+     "dmg": 30,
+     "short": "Karaganow: »Europa wird bestraft.«",
+     "text": "Einspieler: Der Putin-Vertraute Sergej Karaganow droht Europa mit Eskalation bis zum begrenzten Einsatz von Atomwaffen. Zwei BSW-Europaabgeordnete hatten sich mit ihm getroffen."
+    },
+    {
+     "by": "ma",
+     "move": "einig",
+     "form": "Einigkeit",
+     "dmg": 0,
+     "short": "Erschreckend. Da sind wir uns einig.",
+     "text": "Sie findet die Drohung erschreckend. Ein Atomkrieg müsse um jeden Preis vermieden werden, darin seien sich alle einig.",
+     "wichtig": false
+    },
+    {
+     "by": "ma",
+     "move": "behauptung",
+     "form": "Folgerung",
+     "dmg": 10,
+     "short": "Kein Grund, Diplomatie abzubrechen.",
+     "text": "Die Drohung sei kein Anlass, Gespräche zu beenden, sondern einer, es noch mehr zu versuchen."
+    },
+    {
+     "by": "lanz",
+     "move": "logik",
+     "form": "Umkehrschluss",
+     "dmg": 20,
+     "short": "Das war das Ergebnis des Gesprächs.",
+     "text": "Das Treffen sei ja der Versuch gewesen, die Beziehungen zu fördern. Herausgekommen sei die Drohung mit dem Atomkrieg."
+    },
+    {
+     "by": "lanz",
+     "move": "beleg",
+     "form": "Protokoll",
+     "dmg": 20,
+     "short": "Schulenburg: Doktrin, die es nicht gibt.",
+     "text": "Laut Protokoll sagte der BSW-Abgeordnete Michael von der Schulenburg dort, Deutschland sehe Russland als Kriegsgegner und habe eine entsprechende Militärstrategie. Lanz: Die gibt es nicht."
+    },
+    {
+     "by": "ma",
+     "move": "rueckzug",
+     "form": "Ausweichen",
+     "dmg": 0,
+     "short": "Ich war nicht dabei.",
+     "text": "Sie kenne die Aufzeichnung nicht, sei bei dem Treffen nicht gewesen und müsse sich das erst ansehen."
+    },
+    {
+     "by": "ma",
+     "move": "vergleich",
+     "form": "Ablenkung",
+     "dmg": 0,
+     "short": "Und was sagt Kiesewetter?",
+     "text": "Wenn man höre, wie Kiesewetter den Krieg nach Russland tragen wolle, könne man den Eindruck einer solchen Haltung bekommen.",
+     "wichtig": false
+    }
+   ],
+   "verdict": {
+    "winner": "L",
+    "score": [
+     10,
+     9
+    ],
+    "why": "Auf den Beleg folgen Ausweichen und ein Gegenbeispiel.",
+    "text": "Lanz legt ein Protokoll vor und fragt nach einer konkreten falschen Behauptung. Mohamed Ali weicht zweimal aus und wechselt dann das Thema. Dass sie nicht dabei war, ist allerdings eine zulässige Auskunft.",
+    "fouls": [
+     {
+      "by": "ma",
+      "name": "Ablenkung (Kiesewetter)"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Appeasement",
+   "question": "Verhandeln oder standhalten?",
+   "t": 1566,
+   "left": [
+    "frei",
+    "lanz"
+   ],
+   "right": [
+    "ma"
+   ],
+   "blows": [
+    {
+     "by": "frei",
+     "move": "vergleich",
+     "form": "Historischer Vergleich",
+     "dmg": 10,
+     "short": "Churchill: Sie füttern das Krokodil.",
+     "text": "Ihre Position sei Appeasement. Churchill habe gesagt, Appeaser fütterten das Krokodil in der Hoffnung, als Letzte gefressen zu werden."
+    },
+    {
+     "by": "frei",
+     "move": "beleg",
+     "form": "Zitat Putin",
+     "dmg": 10,
+     "short": "Putin trauert der Sowjetunion nach.",
+     "text": "Putin habe den Untergang der Sowjetunion das größte Unglück des Jahrhunderts genannt. Es gehe nicht nur um die Ukraine, auch das Baltikum sei gefährdet.",
+     "wichtig": false
+    },
+    {
+     "by": "frei",
+     "move": "logik",
+     "form": "Folgenargument",
+     "dmg": 10,
+     "short": "Geduldeter Grenzbruch wiederholt sich.",
+     "text": "Wenn man zulasse, dass Grenzen einseitig verändert werden, passiere es wieder. Das eigene Interesse sei die Friedensordnung in Europa.",
+     "wichtig": false
+    },
+    {
+     "by": "ma",
+     "move": "logik",
+     "form": "Widerspruch",
+     "dmg": 30,
+     "short": "Besiegbar oder Angreifer der NATO?",
+     "text": "Man müsse sich entscheiden: Entweder kann man Russland in der Ukraine besiegen, oder es überfällt bald die NATO. Beides zugleich könne nicht stimmen."
+    },
+    {
+     "by": "frei",
+     "move": "behauptung",
+     "form": "Angriff auf die Person",
+     "dmg": 0,
+     "short": "Billige Polemik. Ihre eigene Welt.",
+     "text": "Das sei schockierende, billige Polemik. Sie sei in ihrer eigenen Welt gefangen."
+    },
+    {
+     "by": "frei",
+     "move": "behauptung",
+     "form": "Unterstellung",
+     "dmg": 0,
+     "short": "Wessen Interessen vertreten Sie?",
+     "unsicher": true,
+     "text": "Er fragt, wessen Interessen sie vertrete, und legt nahe, ihre Politik führe zum Atomkrieg. Die Stelle ist stark überlagert.",
+     "wichtig": false
+    },
+    {
+     "by": "ma",
+     "move": "beleg",
+     "form": "Beispiel",
+     "dmg": 20,
+     "short": "Letzten Monat wurde verhandelt.",
+     "text": "Ukraine und Russland hätten im Vormonat gesprochen, ohne Ergebnis, aber als erster Impuls. Über Gefangene werde regelmäßig verhandelt. Fehlende Bereitschaft müsse man herbeiverhandeln.",
+     "wichtig": false
+    },
+    {
+     "by": "lanz",
+     "move": "beleg",
+     "form": "Muster",
+     "dmg": 20,
+     "short": "Nach jedem Besuch fielen Bomben.",
+     "text": "Putins Antwort auf Besucher in Moskau sei regelmäßig ein Bombardement der Ukraine gewesen. Reden und Handeln fielen bei ihm auseinander."
+    }
+   ],
+   "verdict": {
+    "winner": "draw",
+    "score": [
+     9,
+     9
+    ],
+    "why": "Frei greift die Person an, sie bleibt Lanz die Antwort schuldig.",
+    "text": "Mohamed Alis Widerspruchsargument beantwortet Frei nicht in der Sache, sondern mit Angriffen auf sie selbst. Das kostet einen Punkt. Lanz' Hinweis auf das Muster nach Moskau-Besuchen bleibt am Ende unbeantwortet. Punktabzug für beide Seiten.",
+    "fouls": [
+     {
+      "by": "frei",
+      "name": "Angriff auf die Person"
+     },
+     {
+      "by": "frei",
+      "name": "Unterstellung"
+     }
+    ]
+   }
+  }
+ ]
+}

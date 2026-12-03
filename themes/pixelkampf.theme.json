@@ -1,0 +1,120 @@
+{
+  "name": "Pixelkampf",
+  "description": "Entwurf: Übersetzt die neutrale Debattenstruktur in das Prügelspiel. Alles, was mit Darstellung zu tun hat, steht hier und nicht in der Debatte.",
+  "scheme_to_move": {
+    "logic_distinction": "gerade",
+    "logic_contradiction": "gerade",
+    "logic_symmetry": "gerade",
+    "logic_consequence": "gerade",
+    "evidence_statistic": "roundhouse",
+    "evidence_example": "roundhouse",
+    "evidence_document": "roundhouse",
+    "evidence_pattern": "roundhouse",
+    "authority_named": "wurf",
+    "authority_anonymous": "wurf",
+    "quote_clip": "wurf",
+    "analogy": "sprungtritt",
+    "comparison": "sprungtritt",
+    "assertion": "schwinger",
+    "prediction": "schwinger",
+    "motive_attribution": "schwinger",
+    "value_appeal": "schwinger",
+    "none": "schwinger"
+  },
+  "act_to_move": {
+    "concede": "rueckzug",
+    "evade": "rueckzug",
+    "agree": "einigkeit"
+  },
+  "flaw_to_move": {
+    "strawman": "strohmann"
+  },
+  "strength_to_damage": {
+    "0": 0,
+    "1": 10,
+    "2": 20,
+    "3": 30
+  },
+  "factcheck": {
+    "enabled": true,
+    "min_confidence": "medium",
+    "unchecked": "neutral",
+    "fair_from": 80,
+    "unfair_below": 40,
+    "between": "scale_damage",
+    "unfair": {
+      "effect": "backfire",
+      "damage_to_target": 0,
+      "damage_to_self": 30,
+      "energy": -25,
+      "foul": "Falsche Tatsache"
+    },
+    "confirmed_bonus_energy": 10
+  },
+  "margin_to_score": {
+    "narrow": [
+      10,
+      9
+    ],
+    "clear": [
+      10,
+      9
+    ],
+    "decisive": [
+      10,
+      8
+    ]
+  },
+  "moves": {
+    "gerade": {
+      "label": "Gerade",
+      "variants": [
+        "Gerade",
+        "Fronttritt"
+      ]
+    },
+    "wurf": {
+      "label": "Wurf"
+    },
+    "sprungtritt": {
+      "label": "Sprungtritt"
+    },
+    "schwinger": {
+      "label": "Schwinger",
+      "variants": [
+        "Schwinger",
+        "Kopfnuss"
+      ]
+    },
+    "rueckzug": {
+      "label": "Rückzug"
+    },
+    "einigkeit": {
+      "label": "Einigkeit"
+    },
+    "strohmann": {
+      "label": "Strohmann"
+    },
+    "roundhouse": {
+      "label": "Roundhouse-Kick",
+      "superpower": true
+    }
+  },
+  "flaw_labels": {
+    "strawman": "Strohmann",
+    "ad_hominem": "Angriff auf die Person",
+    "tu_quoque": "Tu quoque",
+    "whataboutism": "Ablenkung",
+    "loaded_question": "Suggestivfrage",
+    "slippery_slope": "Dammbruch",
+    "false_dichotomy": "Falsche Alternative",
+    "label_instead_of_argument": "Etikett statt Argument",
+    "redefinition": "Umdeutung",
+    "motte_and_bailey": "Rückzug auf die schwächere These",
+    "unsupported": "Ohne Beleg",
+    "topic_shift": "Themenwechsel"
+  },
+  "participants": {
+    "_hinweis": "Aussehen je Teilnehmer-ID: Farbe und Figur. Wird pro Video ergänzt oder automatisch vergeben."
+  }
+}
