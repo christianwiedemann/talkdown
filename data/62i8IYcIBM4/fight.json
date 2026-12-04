@@ -1,0 +1,1252 @@
+{
+ "slug": "haf360-gniffke",
+ "label": "Hart aber fair 360: Gniffke",
+ "crowd": "Kritiker",
+ "video": {
+  "id": "62i8IYcIBM4",
+  "title": "20 ÖRR-Kritiker gegen SWR-Intendant Kai Gniffke | Hart aber fair 360",
+  "channel": "tagesschau",
+  "minutes": 60
+ },
+ "fighters": {
+  "gniffke": {
+   "name": "Gniffke",
+   "full": "Kai Gniffke, SWR-Intendant",
+   "color": "#5cabff",
+   "look": {
+    "suit": "#1c2a44",
+    "shirt": "#f1efe8",
+    "tie": null,
+    "hair": "#3a2a1c",
+    "skin": "#e3b08c",
+    "long": false
+   },
+   "head": "gniffke"
+  },
+  "verbraucher": {
+   "name": "Verbraucher",
+   "full": "Vertreter einer Verbraucherorganisation",
+   "color": "#ff5a6a",
+   "look": {
+    "suit": "#4a2a2a",
+    "shirt": "#f1efe8",
+    "tie": null,
+    "hair": "#3a2a1c",
+    "skin": "#e3b08c",
+    "long": false
+   }
+  },
+  "forscherin": {
+   "name": "Forscherin",
+   "full": "Medienwissenschaftlerin einer Denkfabrik",
+   "color": "#ffd23f",
+   "look": {
+    "suit": "#4a4020",
+    "shirt": "#f1efe8",
+    "tie": null,
+    "hair": "#3a2a1c",
+    "skin": "#e3b08c",
+    "long": false
+   }
+  },
+  "andrej": {
+   "name": "Andrej",
+   "full": "Andrej, macht online Politikinhalte",
+   "color": "#7be0a4",
+   "look": {
+    "suit": "#1f4433",
+    "shirt": "#f1efe8",
+    "tie": null,
+    "hair": "#3a2a1c",
+    "skin": "#e3b08c",
+    "long": false
+   }
+  },
+  "br": {
+   "name": "BR-Stimme",
+   "full": "Stimme aus dem Bayerischen Rundfunk",
+   "color": "#c084fc",
+   "look": {
+    "suit": "#3b2a55",
+    "shirt": "#f1efe8",
+    "tie": null,
+    "hair": "#3a2a1c",
+    "skin": "#e3b08c",
+    "long": false
+   }
+  },
+  "dressler": {
+   "name": "Dressler",
+   "full": "Simon David Dressler, Politik-Influencer",
+   "color": "#ff8a3d",
+   "look": {
+    "suit": "#4d2c14",
+    "shirt": "#f1efe8",
+    "tie": null,
+    "hair": "#3a2a1c",
+    "skin": "#e3b08c",
+    "long": false
+   }
+  },
+  "glaeser": {
+   "name": "Gläser",
+   "full": "Ronald Gläser, Journalist und Abgeordneter",
+   "color": "#4fd1d9",
+   "look": {
+    "suit": "#16404a",
+    "shirt": "#f1efe8",
+    "tie": null,
+    "hair": "#3a2a1c",
+    "skin": "#e3b08c",
+    "long": false
+   }
+  },
+  "krauthausen": {
+   "name": "Krauthausen",
+   "full": "Aktivist für die Rechte von Menschen mit Behinderung",
+   "color": "#f472b6",
+   "look": {
+    "suit": "#4a1f3a",
+    "shirt": "#f1efe8",
+    "tie": null,
+    "hair": "#3a2a1c",
+    "skin": "#e3b08c",
+    "long": false
+   }
+  },
+  "journalist": {
+   "name": "Journalist",
+   "full": "Journalist, fragt nach den Kosten",
+   "color": "#a3e635",
+   "look": {
+    "suit": "#2f4012",
+    "shirt": "#f1efe8",
+    "tie": null,
+    "hair": "#3a2a1c",
+    "skin": "#e3b08c",
+    "long": false
+   }
+  },
+  "elena": {
+   "name": "Elena",
+   "full": "Elena, fragt nach dem Publikum von morgen",
+   "color": "#fb7185",
+   "look": {
+    "suit": "#4a1f28",
+    "shirt": "#f1efe8",
+    "tie": null,
+    "hair": "#3a2a1c",
+    "skin": "#e3b08c",
+    "long": false
+   }
+  },
+  "schluss": {
+   "name": "Schlussfrage",
+   "full": "Letzter Kritiker der Runde, ohne Namen",
+   "color": "#e2e8f0",
+   "look": {
+    "suit": "#3a4150",
+    "shirt": "#f1efe8",
+    "tie": null,
+    "hair": "#3a2a1c",
+    "skin": "#e3b08c",
+    "long": false
+   }
+  }
+ },
+ "moves": {
+  "logik": {
+   "name": "Gerade",
+   "desc": "Logik: Unterscheidung, Widerspruch, Einwand. Gerade, Cross oder Fronttritt, schnell und ohne Ausholen."
+  },
+  "beleg": {
+   "name": "Roundhouse-Kick",
+   "desc": "Tatsache: Zahl, Datum, Beispiel, Muster. Die Superkraft im Ring: volle Drehung mit gestrecktem Bein auf Kopfhöhe. Ist die Tatsache falsch, trifft der Tritt den, der sie benutzt."
+  },
+  "autoritaet": {
+   "name": "Wurf",
+   "desc": "Zitat oder Einspieler. Fliegt durch den Ring. Ohne Quelle fällt es zu kurz."
+  },
+  "vergleich": {
+   "name": "Sprungtritt",
+   "desc": "Vergleich mit anderen Fällen. Sprung mit dem Knie voran, spektakulär, trifft selten das Thema."
+  },
+  "behauptung": {
+   "name": "Schwinger",
+   "desc": "Behauptung, Etikett, Prognose ohne Beleg. Weit ausgeholter Haken oder hoher Tritt, oft geblockt."
+  },
+  "rueckzug": {
+   "name": "Rückzug",
+   "desc": "Zugeständnis oder Ausweichen. Daumen hoch und ein Schritt zurück."
+  },
+  "einig": {
+   "name": "Einigkeit",
+   "desc": "Alle stimmen zu. Für einen Moment gibt es Daumen hoch von allen."
+  },
+  "strohmann": {
+   "name": "Strohmann",
+   "desc": "Angriff auf eine Position, die keiner vertritt. Trifft nur die Puppe."
+  }
+ },
+ "result": {
+  "short": "Sieben Runden an die Kritiker, zwei an Gniffke, eine unentschieden.",
+  "text": "Gniffke steht in jeder Runde einem anderen Kritiker gegenüber. Er gewinnt zwei Runden, beide gegen Kritik, die bei Etikett oder Vermutung bleibt, und holt ein Unentschieden. Sieben Runden gehen an die Kritiker: Sie kommen mit Zählungen, Studien und Gniffkes eigenen Zitaten, er antwortet oft mit Grundsätzen, den Aufsichtsgremien oder einem Zugeständnis. Seine stärksten Treffer sind Gegenzahlen (38 Cent in 17 Jahren, 40 Prozent Information) und Unterscheidungen. Gewertet ist die Form der Argumente; ob die genannten Zahlen stimmen, ist nicht geprüft."
+ },
+ "rounds": [
+  {
+   "title": "Teuerster der Welt",
+   "question": "Pflichtbeitrag oder Wettbewerb?",
+   "t": 62,
+   "left": [
+    "verbraucher"
+   ],
+   "right": [
+    "gniffke"
+   ],
+   "blows": [
+    {
+     "by": "verbraucher",
+     "move": "beleg",
+     "form": "Zahl",
+     "dmg": 20,
+     "short": "10 Milliarden. Teuerster der Welt.",
+     "text": "Der öffentlich-rechtliche Rundfunk koste 10 Milliarden Euro im Jahr und sei der teuerste der Welt. Ein Basisangebot mit Information würde reichen, den Rest solle jeder freiwillig bezahlen."
+    },
+    {
+     "by": "gniffke",
+     "move": "autoritaet",
+     "form": "Gesetzlicher Auftrag",
+     "dmg": 10,
+     "short": "Unterhaltung steht im Staatsvertrag.",
+     "text": "Der gesetzliche Auftrag umfasse Unterhaltung, Information, Beratung und Bildung."
+    },
+    {
+     "by": "verbraucher",
+     "move": "logik",
+     "form": "Einwand",
+     "dmg": 25,
+     "short": "Verträge kann man ändern.",
+     "text": "Der Medienstaatsvertrag sei nicht in Stein gemeißelt. Weder der Umfang noch die 18 Euro im Monat stünden fest, eine Demokratie könne das ändern."
+    },
+    {
+     "by": "gniffke",
+     "move": "rueckzug",
+     "form": "Zugeständnis",
+     "dmg": 0,
+     "short": "Stimmt, das dürfen die Länder.",
+     "text": "Er räumt ein, es sei Recht und Pflicht der Länder, den Auftrag zu definieren."
+    },
+    {
+     "by": "gniffke",
+     "move": "behauptung",
+     "form": "Wertung",
+     "dmg": 5,
+     "short": "Unterhaltung stiftet Zusammenhalt.",
+     "text": "Auch Unterhaltung sei ein Ansatzpunkt für Zusammenhalt in der Gesellschaft.",
+     "wichtig": false
+    },
+    {
+     "by": "verbraucher",
+     "move": "beleg",
+     "form": "Zahl",
+     "dmg": 10,
+     "short": "ZDF: halbe Sendezeit Unterhaltung.",
+     "text": "Beim ZDF seien 50 Prozent der Sendezeit Unterhaltung, die ARD gebe fast das Dreifache für Unterhaltung aus.",
+     "unsicher": true,
+     "wichtig": false
+    },
+    {
+     "by": "gniffke",
+     "move": "beleg",
+     "form": "Zahl",
+     "dmg": 20,
+     "short": "40 Prozent sind reine Information.",
+     "text": "40 Prozent seien Information pur: Nachrichten, Dokumentationen, politische Magazine, Gesprächssendungen."
+    },
+    {
+     "by": "verbraucher",
+     "move": "logik",
+     "form": "Einwand",
+     "dmg": 15,
+     "short": "40 Prozent sind keine Mehrheit.",
+     "text": "Wenn 40 Prozent in Information fließen, sei das nicht der größte Teil. Zahlen müssten trotzdem alle, auch Studenten."
+    },
+    {
+     "by": "verbraucher",
+     "move": "behauptung",
+     "form": "Verweis ohne Quelle",
+     "dmg": 0,
+     "short": "Studien zeigen: nicht ausgewogen.",
+     "text": "Es gebe Untersuchungen, nach denen die Nachrichten nicht ausgewogen seien. Eine Quelle nennt er nicht."
+    },
+    {
+     "by": "gniffke",
+     "move": "behauptung",
+     "form": "Bestreiten ohne Beleg",
+     "dmg": 5,
+     "short": "Diese Untersuchung gibt es nicht.",
+     "text": "Das sei nicht richtig, eine solche Untersuchung gebe es nicht, jedenfalls keine ernst zu nehmende."
+    }
+   ],
+   "verdict": {
+    "winner": "verbraucher",
+    "score": [
+     10,
+     9
+    ],
+    "why": "Der Auftrag ist änderbar. Gniffke räumt es ein.",
+    "text": "Gniffke beruft sich auf den gesetzlichen Auftrag, der Kritiker zeigt, dass genau der zur Debatte steht, und Gniffke stimmt zu. Die 40 Prozent Information sind ein Treffer, beantworten aber die Kostenfrage nicht. Der Studienstreit am Ende bleibt auf beiden Seiten ohne Beleg.",
+    "fouls": []
+   }
+  },
+  {
+   "title": "Rechenschaft",
+   "question": "Wer prüft die Ausgewogenheit?",
+   "t": 415,
+   "left": [
+    "forscherin"
+   ],
+   "right": [
+    "gniffke"
+   ],
+   "blows": [
+    {
+     "by": "forscherin",
+     "move": "beleg",
+     "form": "Umfrage",
+     "dmg": 20,
+     "short": "37 Prozent fühlen sich nicht vertreten.",
+     "text": "Eine von ihrer Denkfabrik beauftragte Befragung ergebe: 37 Prozent der Bevölkerung fühlten sich im ÖRR politisch nicht oder nicht ausreichend vertreten."
+    },
+    {
+     "by": "forscherin",
+     "move": "autoritaet",
+     "form": "Gutachten des Gegners",
+     "dmg": 20,
+     "short": "Ihr eigenes Gutachten: mehr Konservatives.",
+     "text": "Ein vom BR selbst beauftragtes Gutachten komme zu dem Schluss, konservative und marktliberale Positionen sollten mehr Platz bekommen."
+    },
+    {
+     "by": "gniffke",
+     "move": "logik",
+     "form": "Unterscheidung",
+     "dmg": 15,
+     "short": "Wir vertreten niemandes Meinung.",
+     "text": "Aufgabe sei nicht, Meinungen zu vertreten, sondern die Faktenbasis zu liefern, den Rohstoff für Demokratie."
+    },
+    {
+     "by": "gniffke",
+     "move": "behauptung",
+     "form": "Verweis auf Standards",
+     "dmg": 10,
+     "short": "Zwei Quellen. Immer die andere Seite.",
+     "text": "Man arbeite nach transparenten Kriterien: Zweiquellenprinzip, die andere Seite hören, Sorgfaltspflicht.",
+     "wichtig": false
+    },
+    {
+     "by": "forscherin",
+     "move": "rueckzug",
+     "form": "Zugeständnis",
+     "dmg": 0,
+     "short": "Okay, das kann ich akzeptieren.",
+     "text": "Sie akzeptiert die Antwort zu den Standards und wechselt zur Rechenschaft."
+    },
+    {
+     "by": "forscherin",
+     "move": "logik",
+     "form": "Prinzip",
+     "dmg": 20,
+     "short": "Wer Beitrag nimmt, schuldet Rechenschaft.",
+     "text": "Wer Rundfunkbeiträge einziehe, sei rechenschaftspflichtig, ob er die Meinungsvielfalt wahrt. Das Gutachten empfehle Berichte und Inhaltsanalysen für die Zuschauer."
+    },
+    {
+     "by": "gniffke",
+     "move": "beleg",
+     "form": "Beispiel",
+     "dmg": 15,
+     "short": "Der Rundfunkrat schaut kritisch hin.",
+     "text": "Im SWR-Rundfunkrat säßen Weißer Ring, Landesfrauenrat, Bauernverband, Bund der Selbständigen. Dort müsse er sich jedes Mal rechtfertigen."
+    },
+    {
+     "by": "forscherin",
+     "move": "logik",
+     "form": "Einwand",
+     "dmg": 15,
+     "short": "Gremien ja. Aber der Zahler selbst?",
+     "text": "Die Gremien gebe es schon. Das Gutachten verlange, dass der Beitragszahler selbst Berichte einsehen kann."
+    },
+    {
+     "by": "gniffke",
+     "move": "beleg",
+     "form": "Beispiel",
+     "dmg": 15,
+     "short": "Alle Sitzungen sind öffentlich.",
+     "text": "Die Sitzungen des Rundfunkrats seien öffentlich, dazu komme der neue Medienrat, der eine Leistungsanalyse verlange."
+    },
+    {
+     "by": "forscherin",
+     "move": "logik",
+     "form": "Einwand",
+     "dmg": 10,
+     "short": "Der Medienrat berichtet erst in einem Jahr.",
+     "text": "Der Medienrat lege erst in einem Jahr vor, man könne in Vorleistung gehen.",
+     "wichtig": false
+    },
+    {
+     "by": "gniffke",
+     "move": "behauptung",
+     "form": "Wertung",
+     "dmg": 5,
+     "short": "Nichts prüft besser als die Gremien.",
+     "text": "Es gebe nichts Effektiveres als die Kontrolle durch die Aufsichtsgremien."
+    }
+   ],
+   "verdict": {
+    "winner": "forscherin",
+    "score": [
+     10,
+     9
+    ],
+    "why": "Das eigene Gutachten bleibt unbeantwortet.",
+    "text": "Die Kritikerin arbeitet mit einem Gutachten aus dem Haus des Gegners. Gniffke antwortet mit den bestehenden Gremien und den öffentlichen Sitzungen, das sind Treffer, aber die Empfehlung des Gutachtens, dem Zuschauer selbst Rechenschaft zu geben, greift er nicht auf.",
+    "fouls": []
+   }
+  },
+  {
+   "title": "Täterherkunft",
+   "question": "Bildet Berichten nur ab?",
+   "t": 705,
+   "left": [
+    "andrej"
+   ],
+   "right": [
+    "gniffke"
+   ],
+   "blows": [
+    {
+     "by": "andrej",
+     "move": "autoritaet",
+     "form": "Zitat des Gegners",
+     "dmg": 10,
+     "short": "Sie nannten sich Anwalt der Wirklichkeit.",
+     "text": "Er zitiert Gniffke: Er sehe sich als Anwalt der Wirklichkeit, nicht der vermeintlich Schwachen."
+    },
+    {
+     "by": "andrej",
+     "move": "behauptung",
+     "form": "Vorwurf",
+     "dmg": 5,
+     "short": "Sie verfestigen einen Mythos.",
+     "text": "Der ÖRR verfestige den Mythos überbordender Ausländerkriminalität und trage Sozialkürzungen als Notwendigkeit mit."
+    },
+    {
+     "by": "gniffke",
+     "move": "logik",
+     "form": "Unterscheidung",
+     "dmg": 20,
+     "short": "Berichten heißt nicht zustimmen.",
+     "text": "Wer über eine Debatte berichte, mache sich die Haltung nicht zu eigen. Das sei ein häufiger Trugschluss."
+    },
+    {
+     "by": "gniffke",
+     "move": "vergleich",
+     "form": "Beispiel an sich selbst",
+     "dmg": 10,
+     "short": "Ich bin für Wehrpflicht, der SWR schweigt.",
+     "text": "Er sei Anhänger der Wehrpflicht, trotzdem werde der SWR nie berichten, sie müsse kommen.",
+     "wichtig": false
+    },
+    {
+     "by": "andrej",
+     "move": "beleg",
+     "form": "Studie",
+     "dmg": 25,
+     "short": "Studie: Ausländer dreifach zu oft genannt.",
+     "text": "Eine Untersuchung der Macromedia-Hochschule zeige: Wird bei Gewaltdelikten die Herkunft genannt, seien Ausländer dreimal so häufig vertreten wie in der Kriminalstatistik."
+    },
+    {
+     "by": "gniffke",
+     "move": "behauptung",
+     "form": "Beteuerung",
+     "dmg": 0,
+     "short": "Wir sind neutral.",
+     "text": "Er antwortet auf die Studie zunächst nur mit der Feststellung, man sei neutral."
+    },
+    {
+     "by": "gniffke",
+     "move": "logik",
+     "form": "Abwägung",
+     "dmg": 10,
+     "short": "Im Zweifel nennen, sonst leidet Vertrauen.",
+     "text": "Die Herkunft müsse für die Erklärung der Tat wichtig sein. Im Zweifel lieber einmal mehr nennen, sonst untergrabe das Verschweigen das Vertrauen."
+    },
+    {
+     "by": "andrej",
+     "move": "logik",
+     "form": "Symmetrie",
+     "dmg": 20,
+     "short": "Warum nie, wenn es ein Deutscher war?",
+     "text": "In 95 Prozent der Fälle mit Herkunftsangabe gehe es um Ausländer. Warum sei die Herkunft nicht wichtig, wenn ein Deutscher der Täter ist?"
+    },
+    {
+     "by": "gniffke",
+     "move": "beleg",
+     "form": "Beispiel",
+     "dmg": 10,
+     "short": "Mannheim: Die Herkunft erklärt die Tat.",
+     "text": "Beim Mord an dem Polizisten in Mannheim sei die Herkunft zum Verständnis der Tat nötig gewesen."
+    },
+    {
+     "by": "andrej",
+     "move": "logik",
+     "form": "Einwand",
+     "dmg": 15,
+     "short": "Auch Themenwahl ist Meinung.",
+     "text": "Agenda-Setting wirke auch ohne geäußerte Meinung: wie oft etwas besprochen wird, spiele eine Rolle.",
+     "wichtig": false
+    },
+    {
+     "by": "andrej",
+     "move": "beleg",
+     "form": "Zählung",
+     "dmg": 25,
+     "short": "Nahost: 136 israelische Stimmen, 4 aus Gaza.",
+     "text": "Der Journalist Fabian Goldmann habe gezählt: In 140 Tagesschau-Beiträgen zum Nahostkonflikt seien 136-mal israelische und viermal palästinensische Gesprächspartner vorgekommen."
+    },
+    {
+     "by": "gniffke",
+     "move": "rueckzug",
+     "form": "Ausweichen",
+     "dmg": 0,
+     "short": "Wer war überhaupt bereit zu reden?",
+     "text": "Man müsse prüfen, wer zu Stellungnahmen bereit war. Beide Seiten zu hören, sei wichtig."
+    }
+   ],
+   "verdict": {
+    "winner": "andrej",
+    "score": [
+     10,
+     8
+    ],
+    "why": "Zwei Zählungen, keine Gegenzahl.",
+    "text": "Gniffkes Unterscheidung zwischen Berichten und Zustimmen sitzt. Danach legt der Kritiker zwei konkrete Zählungen vor, auf die Gniffke mit einer Beteuerung, einem Einzelfall und einer Rückfrage antwortet. Die Symmetriefrage nach deutschen Tätern bleibt offen.",
+    "fouls": []
+   }
+  },
+  {
+   "title": "Zu links?",
+   "question": "Bildet der ÖRR alle ab?",
+   "t": 960,
+   "left": [
+    "br"
+   ],
+   "right": [
+    "gniffke"
+   ],
+   "blows": [
+    {
+     "by": "br",
+     "move": "behauptung",
+     "form": "Eindruck aus Zuschriften",
+     "dmg": 10,
+     "short": "Vielen ist der ÖRR zu links.",
+     "text": "Aus Bekanntenkreis und Zuschriften: Viele im konservativen und rechten Spektrum fänden, der ÖRR bilde die Bevölkerung nicht ab."
+    },
+    {
+     "by": "br",
+     "move": "logik",
+     "form": "Folge",
+     "dmg": 10,
+     "short": "Darum wandern sie zu neuen Medien ab.",
+     "text": "Deshalb wanderten viele zu alternativen Medien ab. Besser wäre ein Angebot im ÖRR selbst.",
+     "wichtig": false
+    },
+    {
+     "by": "gniffke",
+     "move": "behauptung",
+     "form": "Beteuerung",
+     "dmg": 5,
+     "short": "Wir berichten weder links noch rechts.",
+     "text": "Man mache keine linke oder rechte Berichterstattung, sondern versuche zu sagen, was ist."
+    },
+    {
+     "by": "gniffke",
+     "move": "vergleich",
+     "form": "Analogie",
+     "dmg": 20,
+     "short": "Ein Chirurg fragt nicht nach der Partei.",
+     "text": "Journalisten sollten arbeiten wie ein Chirurg, der jeden Patienten gleich behandelt, egal welche Partei er selbst oder der Patient wählt."
+    },
+    {
+     "by": "br",
+     "move": "logik",
+     "form": "Rückfrage",
+     "dmg": 15,
+     "short": "Woher kommt dann die Unzufriedenheit?",
+     "text": "Wenn alle neutral arbeiten: Warum schleichen sich Narrative ein, und warum sind gerade rechts so viele unzufrieden?"
+    },
+    {
+     "by": "br",
+     "move": "behauptung",
+     "form": "Etikett",
+     "dmg": 0,
+     "short": "Journalisten sind linksgrün gefärbt.",
+     "text": "Es liege an den Journalisten selbst, die durch Ausbildung und Studium linksgrün gefärbt seien."
+    },
+    {
+     "by": "gniffke",
+     "move": "autoritaet",
+     "form": "Verweis auf die Aufsicht",
+     "dmg": 10,
+     "short": "Die Aufsicht ließe das nie durchgehen.",
+     "text": "Wer gefärbt berichte, bekomme ein Problem. In der Aufsicht säßen kritische Verbände, die das nicht durchgehen ließen."
+    }
+   ],
+   "verdict": {
+    "winner": "gniffke",
+    "score": [
+     9,
+     10
+    ],
+    "why": "Der Chirurg sitzt. Die Kritik bleibt Etikett.",
+    "text": "Die Kritik stützt sich auf Eindrücke und endet in einem Etikett. Gniffkes Vergleich mit dem Chirurgen ist das stärkste Bild der Runde. Die Rückfrage, woher die Unzufriedenheit kommt, beantwortet er allerdings nicht.",
+    "fouls": [
+     {
+      "by": "br",
+      "name": "Etikett statt Argument"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Staatsfunk",
+   "question": "Sind Talkshows einseitig besetzt?",
+   "t": 1430,
+   "left": [
+    "dressler"
+   ],
+   "right": [
+    "gniffke"
+   ],
+   "blows": [
+    {
+     "by": "dressler",
+     "move": "beleg",
+     "form": "Muster aus eigener Erfahrung",
+     "dmg": 20,
+     "short": "Immer einer gegen drei oder vier.",
+     "text": "Er sei in drei Jahren in vielen Talkshows gewesen, zu Wehrpflicht und Aufrüstung. Immer habe er fast allein gegen drei oder vier mit gleicher Meinung gesessen."
+    },
+    {
+     "by": "dressler",
+     "move": "logik",
+     "form": "Gegenüberstellung",
+     "dmg": 15,
+     "short": "Das Volk ist gespalten, die Runde nicht.",
+     "text": "Bei Corona, Waffenlieferungen und Wehrpflicht sei die Bevölkerung gespalten. Die Besetzung der Runden bilde das nicht ab."
+    },
+    {
+     "by": "dressler",
+     "move": "behauptung",
+     "form": "Etikett",
+     "dmg": 0,
+     "short": "Darum ist Staatsfunk völlig fair.",
+     "text": "Der ÖRR richte sich an den Zielen der Bundesrepublik aus und spiele Meinungspluralismus nur. Deshalb sei die Bezeichnung Staatsfunk fair."
+    },
+    {
+     "by": "gniffke",
+     "move": "rueckzug",
+     "form": "Ausweichen mit Scherz",
+     "dmg": 0,
+     "short": "Heute können Sie es mir heimzahlen.",
+     "text": "Wenn er sonst als Einzelner gegen viele antreten musste, könne er es heute heimzahlen.",
+     "wichtig": false
+    },
+    {
+     "by": "gniffke",
+     "move": "strohmann",
+     "form": "Strohmann",
+     "dmg": 0,
+     "short": "Sie schildern ein finsteres Drehbuch.",
+     "text": "Er beschreibt die Kritik als Wahrnehmung eines finsteren Drehbuchs. Das hatte Dressler nicht behauptet."
+    },
+    {
+     "by": "dressler",
+     "move": "logik",
+     "form": "Richtigstellung",
+     "dmg": 20,
+     "short": "Niemand ruft an. Sie tun es freiwillig.",
+     "text": "Er sage nicht, dass morgens jemand anruft. Es geschehe freiwillig. Die Besetzung der Talkshows sei keine Wahrnehmung, sondern Tatsache."
+    },
+    {
+     "by": "gniffke",
+     "move": "behauptung",
+     "form": "Kompliment statt Antwort",
+     "dmg": 5,
+     "short": "Zum Einnorden sind Sie zu selbstbewusst.",
+     "text": "Er habe keine Sorge, dass man ihn einnorde, dafür wirke er zu selbstsicher. Man wolle seine Stimme hören.",
+     "wichtig": false
+    },
+    {
+     "by": "dressler",
+     "move": "vergleich",
+     "form": "Bild",
+     "dmg": 10,
+     "short": "Wir werden behandelt wie eine Piñata.",
+     "text": "Abweichende Meinungen dürften präsentiert werden und würden dann wie eine Piñata verprügelt: egoistisch, unvernünftig, demokratiefeindlich.",
+     "wichtig": false
+    },
+    {
+     "by": "dressler",
+     "move": "logik",
+     "form": "Forderung nach Gegenbeispiel",
+     "dmg": 25,
+     "short": "Nennen Sie eine umgekehrt besetzte Runde.",
+     "text": "Er bittet um ein einziges Beispiel einer Talkshow zu den drei Themen, in der die Besetzung umgekehrt war."
+    },
+    {
+     "by": "gniffke",
+     "move": "logik",
+     "form": "Einwand",
+     "dmg": 10,
+     "short": "Sie sind eingeladen und kommen zu Wort.",
+     "text": "Er sei in den Formaten präsent und könne seine Position beschreiben. Daraus einen Vorwurf zu machen, könne er schwer nachvollziehen."
+    },
+    {
+     "by": "dressler",
+     "move": "behauptung",
+     "form": "Spitze",
+     "dmg": 5,
+     "short": "Die beste Lösung ist immer die der BRD.",
+     "text": "Die besten Lösungen seien zufällig immer die, die für die BRD am besten sind.",
+     "wichtig": false
+    },
+    {
+     "by": "gniffke",
+     "move": "logik",
+     "form": "Konter",
+     "dmg": 5,
+     "short": "Die BRD ist auch unser Land.",
+     "text": "Die BRD sei schließlich auch unser Land, das seien wir selbst.",
+     "wichtig": false
+    }
+   ],
+   "verdict": {
+    "winner": "dressler",
+    "score": [
+     10,
+     8
+    ],
+    "why": "Das Gegenbeispiel kommt nicht.",
+    "text": "Dressler beschreibt ein überprüfbares Muster und verlangt ein Gegenbeispiel. Gniffke nennt keines und antwortet zweimal auf einen Vorwurf, den Dressler ausdrücklich nicht erhebt. Dresslers Etikett Staatsfunk ist dagegen kein Argument und geht ins Leere.",
+    "fouls": [
+     {
+      "by": "gniffke",
+      "name": "Strohmann: »finsteres Drehbuch«"
+     },
+     {
+      "by": "dressler",
+      "name": "Etikett statt Argument"
+     }
+    ]
+   }
+  },
+  {
+   "title": "Hofbericht",
+   "question": "Zu nah an den Mächtigen?",
+   "t": 1790,
+   "left": [
+    "glaeser"
+   ],
+   "right": [
+    "gniffke"
+   ],
+   "blows": [
+    {
+     "by": "glaeser",
+     "move": "behauptung",
+     "form": "Forderung",
+     "dmg": 5,
+     "short": "Der Zwangsbeitrag muss weg.",
+     "text": "Reformen hätten wenig gebracht, die Schlagseite sei geblieben, gespart worden sei nichts. Deshalb müsse der Beitrag weg."
+    },
+    {
+     "by": "glaeser",
+     "move": "logik",
+     "form": "Anreizargument",
+     "dmg": 10,
+     "short": "Nur Geldzwang holt Zuschauer zurück.",
+     "text": "Nur wenn es einen ökonomischen Zwang gebe, werde der ÖRR die verlorenen 30 Prozent wieder erreichen wollen.",
+     "wichtig": false
+    },
+    {
+     "by": "gniffke",
+     "move": "logik",
+     "form": "Folgenargument",
+     "dmg": 15,
+     "short": "Der Beitrag schützt vor Tech-Konzernen.",
+     "text": "Der Beitrag finanziere ein souveränes Mediensystem, unabhängig von chinesischen und amerikanischen Tech-Interessen."
+    },
+    {
+     "by": "gniffke",
+     "move": "beleg",
+     "form": "Verfahren",
+     "dmg": 10,
+     "short": "18,36 Euro. Eine Kommission prüft.",
+     "text": "Die Höhe prüfe eine unabhängige Kommission, dann entschieden die Länder.",
+     "wichtig": false
+    },
+    {
+     "by": "glaeser",
+     "move": "beleg",
+     "form": "Zitat aus SWR-Meldung",
+     "dmg": 20,
+     "short": "SWR: »gelungener Einstand« des Ministers.",
+     "text": "Er liest eine SWR-Meldung vor: Der neue Arbeitsminister habe einen anspruchsvollen und gelungenen Einstand gehabt und sich Respekt verschafft. Das sei eine Nichtnachricht."
+    },
+    {
+     "by": "glaeser",
+     "move": "vergleich",
+     "form": "Gedankenexperiment",
+     "dmg": 15,
+     "short": "Derselbe Text über Weidel? Niemals.",
+     "text": "Man stelle sich denselben Text mit Alice Weidel vor. Das würde der SWR nie bringen."
+    },
+    {
+     "by": "gniffke",
+     "move": "logik",
+     "form": "Gegenprobe",
+     "dmg": 15,
+     "short": "Als Ministerin bekäme sie den Bericht.",
+     "text": "Wäre Weidel neue Arbeitsministerin mit erster großer Rede, gäbe es darüber auch einen Bericht."
+    },
+    {
+     "by": "gniffke",
+     "move": "beleg",
+     "form": "Beispiel",
+     "dmg": 20,
+     "short": "Weidel war erster O-Ton der Tagesschau.",
+     "text": "In der Tagesschau zur Haushaltsdebatte sei Weidel zwei Tage zuvor der erste O-Ton gewesen."
+    },
+    {
+     "by": "gniffke",
+     "move": "behauptung",
+     "form": "Wertung",
+     "dmg": 5,
+     "short": "83 Millionen kontrollieren uns täglich.",
+     "text": "Man arbeite unter den Augen der Öffentlichkeit und der Aufsichtsgremien.",
+     "wichtig": false
+    }
+   ],
+   "verdict": {
+    "winner": "gniffke",
+    "score": [
+     9,
+     10
+    ],
+    "why": "Das Weidel-Beispiel kontert den Vergleich.",
+    "text": "Gläser bringt ein konkretes Zitat, das Gedankenexperiment dazu bleibt aber eine Vermutung. Gniffke dreht den Vergleich um und legt ein eigenes Beispiel nach. Auf den lobenden Ton der Meldung selbst geht er nicht ein.",
+    "fouls": []
+   }
+  },
+  {
+   "title": "Die neue Norm",
+   "question": "Wo bleibt die eigene Perspektive?",
+   "t": 2100,
+   "left": [
+    "krauthausen"
+   ],
+   "right": [
+    "gniffke"
+   ],
+   "blows": [
+    {
+     "by": "krauthausen",
+     "move": "beleg",
+     "form": "Beispiel",
+     "dmg": 20,
+     "short": "Ihr Vorzeige-Format wird eingestellt.",
+     "text": "Die ARD-Broschüre zum Gemeinwohl nenne seinen Podcast als Beispiel für Vielfalt. Genau dieses Format werde eingestellt."
+    },
+    {
+     "by": "krauthausen",
+     "move": "beleg",
+     "form": "Muster",
+     "dmg": 15,
+     "short": "Erst Radio, dann Podcast, dann weg.",
+     "text": "Seit 20 Jahren dasselbe: Formate wandern aus dem Programm in den Podcast, verfehlen dort die Ziele und verschwinden. Die versprochene Fläche sehe er nicht."
+    },
+    {
+     "by": "gniffke",
+     "move": "logik",
+     "form": "Prinzip",
+     "dmg": 15,
+     "short": "Behinderung gehört in alle Sendungen.",
+     "text": "Keine gesonderten Sendungen mehr, weil Behinderung Teil des normalen Lebens sei und in allen Angeboten vorkommen solle."
+    },
+    {
+     "by": "gniffke",
+     "move": "beleg",
+     "form": "Beispiel",
+     "dmg": 10,
+     "short": "Reportage: Chirurg im Rollstuhl.",
+     "text": "Die Landesschau habe gerade über einen Chirurgen im Rollstuhl berichtet."
+    },
+    {
+     "by": "krauthausen",
+     "move": "logik",
+     "form": "Wendet das Beispiel",
+     "dmg": 20,
+     "short": "Genau das: Opfer oder Superheld.",
+     "text": "Menschen mit Behinderung kämen entweder als Schicksal oder als Superhelden vor, Paralympics oder eben Chirurgen. Die Redaktionen seien nicht mit ihnen besetzt."
+    },
+    {
+     "by": "krauthausen",
+     "move": "logik",
+     "form": "Unterscheidung",
+     "dmg": 15,
+     "short": "Über uns statt aus unserer Sicht.",
+     "text": "Am Ende werde nur noch über Behinderung berichtet, nicht aus der Perspektive der Menschen, wie es andere Gruppen mit eigenen Formaten können.",
+     "wichtig": false
+    },
+    {
+     "by": "gniffke",
+     "move": "rueckzug",
+     "form": "Zugeständnis",
+     "dmg": 0,
+     "short": "Da haben Sie einen wunden Punkt.",
+     "text": "Sein Ziel sei Berichterstattung mit und von diesen Menschen. Das sei ein wunder Punkt."
+    },
+    {
+     "by": "gniffke",
+     "move": "beleg",
+     "form": "Zahl",
+     "dmg": 15,
+     "short": "Halbes Angebot mit Audiodeskription.",
+     "text": "50 Prozent der Angebote hätten Audiodeskription, im Ersten sei fast alles untertitelt, in den Dritten etwa 80 Prozent."
+    },
+    {
+     "by": "gniffke",
+     "move": "rueckzug",
+     "form": "Zugeständnis",
+     "dmg": 0,
+     "short": "Bei den Machern ist Luft nach oben.",
+     "text": "Bei Machern und Moderation sei noch Luft nach oben.",
+     "wichtig": false
+    },
+    {
+     "by": "krauthausen",
+     "move": "logik",
+     "form": "Nachfrage",
+     "dmg": 10,
+     "short": "Welche Ziele? Bis wann?",
+     "text": "Er möchte wissen, welche Ziele es gibt und bis wann man sie erwarten kann.",
+     "wichtig": false
+    }
+   ],
+   "verdict": {
+    "winner": "krauthausen",
+    "score": [
+     10,
+     9
+    ],
+    "why": "Er dreht Gniffkes Beispiel um. Der gibt nach.",
+    "text": "Gniffkes Prinzip ist schlüssig, sein Beispiel liefert dem Kritiker aber genau das Klischee, das der beklagt. Gniffke räumt den Punkt ein. Die Zahlen zur Barrierefreiheit treffen, beantworten aber eine andere Frage als die nach der eigenen Perspektive.",
+    "fouls": []
+   }
+  },
+  {
+   "title": "Halbes Geld",
+   "question": "Warum kostet es so viel?",
+   "t": 2740,
+   "left": [
+    "journalist"
+   ],
+   "right": [
+    "gniffke"
+   ],
+   "blows": [
+    {
+     "by": "journalist",
+     "move": "beleg",
+     "form": "Rangbehauptung",
+     "dmg": 15,
+     "short": "Teuerstes Rundfunksystem der Welt.",
+     "text": "Er sehe keine echten Sparbemühungen. Es sei das teuerste Rundfunksystem der Welt. Warum brauche Grundversorgung so viel Geld?"
+    },
+    {
+     "by": "gniffke",
+     "move": "beleg",
+     "form": "Zahl",
+     "dmg": 20,
+     "short": "In 17 Jahren nur 38 Cent mehr.",
+     "text": "Gegenfrage: Der Beitrag sei in 17 Jahren um 38 Cent gestiegen. Welche andere Abgabe könne das von sich sagen?"
+    },
+    {
+     "by": "gniffke",
+     "move": "behauptung",
+     "form": "Wertung",
+     "dmg": 5,
+     "short": "Gute Information macht das Land stark.",
+     "text": "Die Leistungsfähigkeit der drittgrößten Industrienation beruhe auch auf guter Information.",
+     "wichtig": false
+    },
+    {
+     "by": "journalist",
+     "move": "vergleich",
+     "form": "Ländervergleich",
+     "dmg": 25,
+     "short": "Die BBC schafft es mit der Hälfte.",
+     "text": "Die BBC bediene eine ähnlich große Nation mit der Hälfte des Geldes. Würde die Demokratie zusammenbrechen, wenn man die Hälfte wegnähme?"
+    },
+    {
+     "by": "gniffke",
+     "move": "logik",
+     "form": "Unterscheidung",
+     "dmg": 15,
+     "short": "Wir sind föderal. Heimat kostet.",
+     "text": "Die ARD sei teurer, weil Deutschland föderal ist. Die Menschen in Bautzen hätten andere Interessen als die in Bitburg."
+    },
+    {
+     "by": "journalist",
+     "move": "beleg",
+     "form": "Zahl",
+     "dmg": 15,
+     "short": "17 Sender, über 50 Radiowellen.",
+     "text": "Dafür brauche es nicht 17 Fernsehsender, über 50 Radiowellen und hunderte Social-Media-Kanäle."
+    },
+    {
+     "by": "journalist",
+     "move": "behauptung",
+     "form": "Umkehrung",
+     "dmg": 5,
+     "short": "Sie bedrohen die Vielfalt.",
+     "text": "Der ÖRR mache sich überall breit, wo Private jeden Euro dreimal umdrehen müssten.",
+     "wichtig": false
+    },
+    {
+     "by": "gniffke",
+     "move": "logik",
+     "form": "Systemargument",
+     "dmg": 15,
+     "short": "Private können lassen, was wir müssen.",
+     "text": "Das duale System hänge zusammen: Die Privaten könnten weglassen, was sich nicht refinanziert, weil der ÖRR dazu verpflichtet sei."
+    },
+    {
+     "by": "gniffke",
+     "move": "beleg",
+     "form": "Zahl",
+     "dmg": 10,
+     "short": "100 Korrespondenten weltweit.",
+     "text": "100 Korrespondenten, Kulturauftrag, Barrierefreiheit: Das könne ein privates Unternehmen nicht refinanzieren.",
+     "wichtig": false
+    },
+    {
+     "by": "journalist",
+     "move": "logik",
+     "form": "Wendet das Beispiel",
+     "dmg": 15,
+     "short": "Genau das verzerrt den Wettbewerb.",
+     "text": "Zur Weltklimakonferenz rückten ARD und ZDF in Mannschaftsstärke an, doppelt besetzt, während Private überlegen, ob sie einen Kollegen schicken."
+    },
+    {
+     "by": "gniffke",
+     "move": "vergleich",
+     "form": "Regionalvergleich",
+     "dmg": 5,
+     "short": "Flensburg sieht es anders als Garmisch.",
+     "text": "Regionen hätten eigene Sichtweisen auf den Klimawandel, etwa die Eifel nach der Flut. Viele Berichterstatter seien deshalb richtig."
+    },
+    {
+     "by": "journalist",
+     "move": "logik",
+     "form": "Deutung der Antwort",
+     "dmg": 5,
+     "short": "Die Hälfte haben Sie nicht verneint.",
+     "text": "Er hält fest, Gniffke habe nicht verneint, mit der Hälfte auszukommen. Gniffke hatte mit »Nein, aber« geantwortet.",
+     "unsicher": true,
+     "wichtig": false
+    }
+   ],
+   "verdict": {
+    "winner": "journalist",
+    "score": [
+     10,
+     9
+    ],
+    "why": "Der BBC-Vergleich bleibt halb beantwortet.",
+    "text": "Gniffke kontert mit einer starken Zahl und begründet die Mehrkosten mit dem Föderalismus. Warum daraus die doppelten Kosten der BBC folgen, bleibt offen. Den Hinweis auf die Korrespondenten wendet der Kritiker gegen ihn.",
+    "fouls": []
+   }
+  },
+  {
+   "title": "Verzerrung",
+   "question": "Verzerrt die Statistik das Bild?",
+   "t": 3090,
+   "left": [
+    "elena"
+   ],
+   "right": [
+    "gniffke"
+   ],
+   "blows": [
+    {
+     "by": "elena",
+     "move": "beleg",
+     "form": "Prognose",
+     "dmg": 10,
+     "short": "2030: jeder zweite Junge mit Migration.",
+     "text": "Um 2030 habe etwa die Hälfte der jungen Menschen eine Einwanderungsgeschichte. Das sei das Publikum von morgen, das der ÖRR schlecht erreiche und verzerrt darstelle."
+    },
+    {
+     "by": "gniffke",
+     "move": "behauptung",
+     "form": "Bestreiten",
+     "dmg": 0,
+     "short": "Sie wird nicht verzerrt dargestellt.",
+     "text": "Wenn Kriminalität Bezüge zur Herkunft habe, berichte man die Fakten. Das sei keine Verzerrung."
+    },
+    {
+     "by": "elena",
+     "move": "beleg",
+     "form": "Zahl",
+     "dmg": 25,
+     "short": "Statistik 30 Prozent, Berichte 95.",
+     "text": "In der Polizeistatistik seien 30 Prozent Ausländer, in der Berichterstattung mit Herkunftsangabe 95 Prozent. Das sei faktisch eine Verzerrung."
+    },
+    {
+     "by": "gniffke",
+     "move": "logik",
+     "form": "Erklärung",
+     "dmg": 15,
+     "short": "Spektakuläre Fälle prägen die Zählung.",
+     "text": "Die Fälle, die das Gros der Berichte ausmachen, seien die spektakulären wie Magdeburg und Mannheim. Daraus entstünden statistische Effekte, keine Voreingenommenheit."
+    },
+    {
+     "by": "elena",
+     "move": "logik",
+     "form": "Nachfrage",
+     "dmg": 5,
+     "short": "Und wie erreichen Sie die Jungen?",
+     "text": "Sie fragt nach der Strategie für die junge Zielgruppe.",
+     "wichtig": false
+    },
+    {
+     "by": "gniffke",
+     "move": "beleg",
+     "form": "Rangangabe",
+     "dmg": 20,
+     "short": "Tagesschau: Nummer eins auf TikTok.",
+     "text": "Das erfolgreichste Medienangebot auf Instagram und TikTok sei die Tagesschau."
+    },
+    {
+     "by": "gniffke",
+     "move": "beleg",
+     "form": "Zahl",
+     "dmg": 15,
+     "short": "85 Prozent unter 25 kennen Funk.",
+     "text": "85 Prozent der unter 25-Jährigen kennten Funk, etwa zwei Drittel davon nutzten es.",
+     "wichtig": false
+    }
+   ],
+   "verdict": {
+    "winner": "draw",
+    "score": [
+     9,
+     9
+    ],
+    "why": "Zahl gegen Erklärung. Beides bleibt stehen.",
+    "text": "Die Zahlen der Kritikerin treffen, Gniffke erklärt den Effekt, ohne ihn zu bestreiten. Bei der Frage nach den Jungen antwortet er mit Reichweite, nicht mit der gefragten Zielgruppe.",
+    "fouls": []
+   }
+  },
+  {
+   "title": "Missionseifer",
+   "question": "Neutral oder missionarisch?",
+   "t": 3250,
+   "left": [
+    "schluss"
+   ],
+   "right": [
+    "gniffke"
+   ],
+   "blows": [
+    {
+     "by": "schluss",
+     "move": "autoritaet",
+     "form": "Zitat des Gegners",
+     "dmg": 20,
+     "short": "Sie sprachen von missionarischem Eifer.",
+     "text": "Gniffke habe auf der Re:publica gesagt, bei der Tagesschau habe es missionarischen Eifer gegeben. Wie passe das zu den Aussagen von heute?"
+    },
+    {
+     "by": "gniffke",
+     "move": "rueckzug",
+     "form": "Zugeständnis",
+     "dmg": 0,
+     "short": "2015 lief nicht alles richtig.",
+     "text": "Er habe sich auf 2015 bezogen: Im Umgang mit Pegida habe man die Menschen unterschwellig spüren lassen, was sie nicht gut finden sollen."
+    },
+    {
+     "by": "gniffke",
+     "move": "behauptung",
+     "form": "Beteuerung",
+     "dmg": 5,
+     "short": "Wir haben daraus gelernt.",
+     "text": "Man habe die richtigen Konsequenzen gezogen und behandle solche Strömungen heute journalistisch redlich."
+    },
+    {
+     "by": "schluss",
+     "move": "behauptung",
+     "form": "Vorwurf",
+     "dmg": 5,
+     "short": "Bei Corona ist es wieder passiert.",
+     "text": "Bei Corona sei dasselbe wieder passiert, und es sei heute noch so."
+    },
+    {
+     "by": "gniffke",
+     "move": "logik",
+     "form": "Unterscheidung",
+     "dmg": 15,
+     "short": "Ansprachen senden ist keine Kumpanei.",
+     "text": "Wer die Ansprache einer Ministerpräsidentin übertrug, steckte nicht mit ihr unter einer Decke. Die Menschen wollten wissen, ob sie zur Arbeit dürfen."
+    },
+    {
+     "by": "schluss",
+     "move": "logik",
+     "form": "Prinzip",
+     "dmg": 15,
+     "short": "Bei Grundrechten gilt: kritischer sein.",
+     "text": "Journalisten müssten gegenüber Regierenden kritisch sein, gerade wenn Grundrechte eingeschränkt werden. Die Maßnahmen hätten stärker kritisiert werden müssen."
+    },
+    {
+     "by": "schluss",
+     "move": "behauptung",
+     "form": "Beispiel ohne Beleg",
+     "dmg": 0,
+     "short": "Tagesschau: »Pflanzensprengstoff«.",
+     "text": "Es gebe lächerliche Tagesschau-Artikel, etwa über einen Fernseher, der Energie produziert, und über Pflanzensprengstoff.",
+     "wichtig": false
+    },
+    {
+     "by": "gniffke",
+     "move": "logik",
+     "form": "Unterscheidung",
+     "dmg": 15,
+     "short": "Kritisch sein heißt nicht kritisieren.",
+     "text": "Journalismus müsse sagen, was ist. Kritisch zu sein sei etwas anderes, als es für die Aufgabe zu halten, zu kritisieren."
+    }
+   ],
+   "verdict": {
+    "winner": "schluss",
+    "score": [
+     10,
+     9
+    ],
+    "why": "Das eigene Zitat zwingt zum Zugeständnis.",
+    "text": "Der Kritiker eröffnet mit Gniffkes eigenem Satz, und der räumt den Fehler für 2015 ein. Bei Corona stehen Prinzip gegen Unterscheidung, beide treffen. Das Zugeständnis gibt den knappen Ausschlag.",
+    "fouls": []
+   }
+  }
+ ]
+}

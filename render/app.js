@@ -80,6 +80,9 @@ window.bootFight = function (D, assets) {
   });
   var tie = MULTI ? rec[rank[0]].w === rec[rank[1]].w && rec[rank[0]].pts * rec[rank[1]].n === rec[rank[1]].pts * rec[rank[0]].n : rec[rank[0]].pts === rec[rank[1]].pts;
   var champ = tie ? null : rank[0];
+  // Einer gegen viele: Steht bei vielen Kämpfern einer in jeder Runde im Ring, zählt am Ende er gegen alle anderen zusammen.
+  var HOST = ids.length > 4 ? ids.filter(function (id) { return R.every(function (r) { return sideOf(r, id); }); })[0] || null : null;
+  var CROWD = D.crowd || 'Herausforderer', hostLost = HOST ? rec[HOST].l : 0, hostWon = HOST ? rec[HOST].w : 0;
   var callOf = function (r) {
     var v = r.verdict;
     return v.winner === 'none' ? 'Ohne Wertung'
@@ -204,7 +207,7 @@ window.bootFight = function (D, assets) {
   }
 
   $('meta').innerHTML = 'Nach <a href="' + url(0) + '" target="_blank" rel="noopener">' + esc(D.video.title) + '</a>';
-  $('title').innerHTML = ids.map(function (id) { return ink(id, F[id].name); }).join(MULTI ? ' <small>·</small> ' : ' <small>vs</small> ');
+  $('title').innerHTML = HOST ? ink(HOST, F[HOST].name) + ' <small>vs</small> ' + esc((ids.length - 1) + ' ' + CROWD) : ids.map(function (id) { return ink(id, F[id].name); }).join(MULTI ? ' <small>·</small> ' : ' <small>vs</small> ');
 
   // ---- Zeichnen: Hintergrund und Effekte ---------------------------------
   function txt(str, x, y, color, size, align) {
@@ -627,7 +630,7 @@ window.bootFight = function (D, assets) {
           return '<tr><th scope="row" style="color:' + F[id].color + '">' + esc(F[id].name) + '</th><td>' + c.w + '</td><td>' + c.d + '</td><td>' + c.l +
             '</td><td>' + c.hits + ' von ' + c.tries + '</td><td>' + c.fouls + '</td></tr>';
         }).join(''));
-      var ally = '';
+      var ally = '', TEAMS = R.some(function (r) { return r.left.length > 1 || r.right.length > 1; });
       ids.forEach(function (a, i) {
         ids.slice(i + 1).forEach(function (b) {
           var same = 0, opp = 0;
@@ -635,7 +638,7 @@ window.bootFight = function (D, assets) {
           ally += '<tr><th scope="row">' + ink(a, F[a].name) + ' und ' + ink(b, F[b].name) + '</th><td>' + same + '</td><td>' + opp + '</td></tr>';
         });
       });
-      html += '<h2>Wer stand bei wem</h2>' + table('<th scope="col">Paar</th><th scope="col">Runden gemeinsam</th><th scope="col">Runden gegeneinander</th>', ally) +
+      if (TEAMS) html += '<h2>Wer stand bei wem</h2>' + table('<th scope="col">Paar</th><th scope="col">Runden gemeinsam</th><th scope="col">Runden gegeneinander</th>', ally) +
         '<p class="explain">' + ids.map(function (id) { return esc(F[id].name) + ' stand ' + rec[id].alone + '-mal allein auf seiner Seite'; }).join(', ') + '.</p>';
     }
     html += '<h2>Punktzettel</h2>' + table('<th scope="col">Runde</th>' + R.map(function (r, i) { return '<th scope="col">' + (i + 1) + '</th>'; }).join('') + '<th scope="col">Σ</th>',
@@ -650,12 +653,18 @@ window.bootFight = function (D, assets) {
     R.forEach(function (r) { r.blows.forEach(function (b) {
       var u = use[b.move] || (use[b.move] = {}), c = u[b.by] || (u[b.by] = [0, 0]); c[0]++; if (b.dmg > 0) c[1]++;
     }); });
-    html += '<h2>Treffer nach Schlagart</h2>' + table('<th scope="col">Schlag</th>' + ids.map(th).join(''),
-      Object.keys(MV).filter(function (m) { return use[m] && m !== 'rueckzug' && m !== 'einig'; }).map(function (m) {
-        return '<tr><th scope="row">' + esc(MV[m].name) + '</th>' + ids.map(function (id) {
-          var c = use[m][id]; return '<td>' + (c ? c[1] + ' von ' + c[0] : '–') + '</td>';
-        }).join('') + '</tr>';
-      }).join(''));
+    var used = Object.keys(MV).filter(function (m) { return use[m] && m !== 'rueckzug' && m !== 'einig'; });
+    var cell = function (m, id) { var c = use[m][id]; return '<td>' + (c ? c[1] + ' von ' + c[0] : '–') + '</td>'; };
+    // Bei vielen Kämpfern stehen die Kämpfer in den Zeilen, sonst wird die Tabelle zu breit.
+    html += '<h2>Treffer nach Schlagart</h2>' + (ids.length > 4
+      ? table('<th scope="col">Kämpfer</th>' + used.map(function (m) { return '<th scope="col">' + esc(MV[m].name) + '</th>'; }).join(''),
+        ids.map(function (id) {
+          return '<tr><th scope="row" style="color:' + F[id].color + '">' + esc(F[id].name) + '</th>' + used.map(function (m) { return cell(m, id); }).join('') + '</tr>';
+        }).join(''))
+      : table('<th scope="col">Schlag</th>' + ids.map(th).join(''),
+        used.map(function (m) {
+          return '<tr><th scope="row">' + esc(MV[m].name) + '</th>' + ids.map(function (id) { return cell(m, id); }).join('') + '</tr>';
+        }).join('')));
     return html;
   }
   function log(s) {
@@ -701,11 +710,13 @@ window.bootFight = function (D, assets) {
       setHp('L', 100); setHp('R', 100); hud(null); score(null);
       rank.forEach(function (id, n) {
         var f = st[id], pos = [160, 96, 224, 46, 274][n] || 160;
+        if (n > 4) { f.on = false; f.actor.show(false); return; } // auf der Bühne ist Platz für fünf
         f.on = true; f.actor.show(true); f.side = pos <= 160 ? 'L' : 'R'; f.slot = n; f.x = f.tx = pos;
-        clip(id, champ === id ? 'Dance_Loop' : 'Idle_Loop', { loop: true }); f.hold = true;
+        var dance = HOST ? (hostWon > hostLost ? id === HOST : hostLost > hostWon && id !== HOST && rec[id].w > 0) : champ === id;
+        clip(id, dance ? 'Dance_Loop' : 'Idle_Loop', { loop: true }); f.hold = true;
       });
-      var head = !champ ? 'Unentschieden' : MULTI ? 'Sieger: ' + F[champ].name : 'Punktsieg ' + F[champ].name + ' ' + rec[rank[0]].pts + ':' + rec[rank[1]].pts;
-      banner('Schlussgong', head, D.result.short, champ ? F[champ].color : null);
+      var head = HOST ? CROWD + ' ' + hostLost + ' : ' + hostWon + ' ' + F[HOST].name : !champ ? 'Unentschieden' : MULTI ? 'Sieger: ' + F[champ].name : 'Punktsieg ' + F[champ].name + ' ' + rec[rank[0]].pts + ':' + rec[rank[1]].pts;
+      banner('Schlussgong', head, D.result.short, HOST ? (hostWon > hostLost ? F[HOST].color : null) : champ ? F[champ].color : null);
       $('kom-text').textContent = D.result.short;
       lastRound = -1;
     } else {
@@ -848,7 +859,8 @@ window.bootFight = function (D, assets) {
   $('credits').innerHTML = (D.credits || []).map(function (c) {
     return esc(c.name) + ': <a href="' + esc(c.page) + '" target="_blank" rel="noopener">' + esc(c.artist || 'Wikimedia Commons') + '</a>, ' + esc(c.license);
   }).join(' · ') || 'Keine Fotos verwendet.';
-  $('cast').innerHTML = ids.map(function (id) { return ink(id, F[id].name) + ' <span>' + esc(F[id].full) + '</span>'; }).join(' · ');
+  var castHtml = ids.map(function (id) { return ink(id, F[id].name) + ' <span>' + esc(F[id].full) + '</span>'; }).join(' · ');
+  $('cast').innerHTML = HOST ? '<details><summary>' + ids.length + ' Kämpfer anzeigen</summary>' + castHtml + '</details>' : castHtml;
 
   if (D.debug) {
     // Entwicklungshilfe: Schritt mit künstlicher Uhr bis zum gewünschten Zeitpunkt durchrechnen, dann steht das Bild.
